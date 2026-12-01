@@ -1,0 +1,64 @@
+{
+  "documents": [
+    {
+      "id": "sao_scholarship_3341",
+      "source_file": "knowledge_base/raw/scholarships/sao_scholarship_3341.json",
+      "title_en": "BNBU Undergraduate Financial Aid Overview (June 2026)",
+      "category": "tuition_scholarships",
+      "subcategory": "scholarships",
+      "applicable_year": null,
+      "applicant_group": "all",
+      "student_stage": "mixed",
+      "content_file": "knowledge_base/documents/sao_scholarship_3341.en.json",
+      "language": "en"
+    },
+    {
+      "id": "sao_scholarship_7789",
+      "source_file": "knowledge_base/raw/scholarships/sao_scholarship_7789.json",
+      "title_en": "President's Honor Award and Dean's Award Regulations",
+      "category": "tuition_scholarships",
+      "subcategory": "scholarships",
+      "applicable_year": "2025-2026",
+      "applicant_group": "all",
+      "student_stage": "enrolled",
+      "content_file": "knowledge_base/documents/sao_scholarship_7789.en.json",
+      "language": "en"
+    },
+    {
+      "id": "sao_scholarship_7779",
+      "source_file": "knowledge_base/raw/scholarships/sao_scholarship_7779.json",
+      "title_en": "First Class Award and Second Class Award Regulations",
+      "category": "tuition_scholarships",
+      "subcategory": "scholarships",
+      "applicable_year": "2025-2026",
+      "applicant_group": "all",
+      "student_stage": "enrolled",
+      "content_file": "knowledge_base/documents/sao_scholarship_7779.en.json",
+      "language": "en"
+    },
+    {
+      "id": "sao_scholarship_7489",
+      "source_file": "knowledge_base/raw/scholarships/sao_scholarship_7489.json",
+      "title_en": "National Scholarship Regulations",
+      "category": "tuition_scholarships",
+      "subcategory": "scholarships",
+      "applicable_year": null,
+      "applicant_group": "mainland",
+      "student_stage": "enrolled",
+      "content_file": "knowledge_base/documents/sao_scholarship_7489.en.json",
+      "language": "en"
+    },
+    {
+      "id": "sao_scholarship_4209",
+      "source_file": "knowledge_base/raw/scholarships/sao_scholarship_4209.json",
+      "title_en": "BNBU Scholarship and Financial Aid Overview (2026)",
+      "category": "tuition_scholarships",
+      "subcategory": "scholarships",
+      "applicable_year": null,
+      "applicant_group": "all",
+      "student_stage": "mixed",
+      "content_file": "knowledge_base/documents/sao_scholarship_4209.en.json",
+      "language": "en"
+    }
+  ]
+}

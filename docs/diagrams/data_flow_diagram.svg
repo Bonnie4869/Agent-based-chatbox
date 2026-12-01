@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1420" viewBox="0 0 1900 1420">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#607B91"/></marker></defs>
+<title>Data Flow Diagram</title>
+<rect x="0" y="0" width="1900" height="1420" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="60" y="48" width="10" height="60" rx="0" fill="#087F8C" stroke="#087F8C" stroke-width="2"/>
+<text x="92" y="53" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#17334D">
+<tspan x="92" dy="0">BNBU Information Chatbot | Data Flow Diagram</tspan>
+</text>
+<text x="92" y="105" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#52697D">
+<tspan x="92" dy="0">Level 1 • Numbered processes, external entities and labelled local data stores</tspan>
+</text>
+<rect x="35" y="180" width="1830" height="615" rx="18" fill="#ECF8F6" stroke="#CEDDE9" stroke-width="2"/>
+<text x="59" y="200" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1769AA">
+<tspan x="59" dy="0">A. OFFLINE DATA PREPARATION — MANUALLY INITIATED</tspan>
+</text>
+<rect x="75" y="250" width="260" height="125" rx="0" fill="#FFFFFF" stroke="#1769AA" stroke-width="2"/>
+<text x="205.0" y="270" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="20.0" font-weight="700" fill="#17334D">
+<tspan x="205.0" dy="0">Official BNBU sources</tspan>
+</text>
+<text x="205.0" y="308" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52697D">
+<tspan x="205.0" dy="0">Public pages, documents</tspan>
+<tspan x="205.0" dy="24.3">and reference URLs</tspan>
+</text>
+<rect x="420" y="250" width="290" height="145" rx="14" fill="#FFFFFF" stroke="#1769AA" stroke-width="2"/>
+<text x="438" y="262" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1769AA">
+<tspan x="438" dy="0">1.0</tspan>
+</text>
+<polyline points="420,288 710,288" fill="none" stroke="#CEDDE9" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="565.0" y="299" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17334D">
+<tspan x="565.0" dy="0">Collect sources</tspan>
+</text>
+<text x="565.0" y="337" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52697D">
+<tspan x="565.0" dy="0">Fetch designated HTML</tspan>
+<tspan x="565.0" dy="24.3">or record link-only URLs</tspan>
+</text>
+<rect x="790" y="250" width="290" height="125" rx="0" fill="#ECF8F6" stroke="#087F8C" stroke-width="2"/>
+<polyline points="804,250 804,375" fill="none" stroke="#087F8C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="935.0" y="270" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17334D">
+<tspan x="935.0" dy="0">D1  Raw archive</tspan>
+</text>
+<text x="935.0" y="308" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="16.8" font-weight="400" fill="#52697D">
+<tspan x="935.0" dy="0">Original HTML and source JSON</tspan>
+<tspan x="935.0" dy="22.680000000000003">Chinese retained as provenance</tspan>
+</text>
+<rect x="1160" y="250" width="300" height="145" rx="14" fill="#FFFFFF" stroke="#1769AA" stroke-width="2"/>
+<text x="1178" y="262" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1769AA">
+<tspan x="1178" dy="0">2.0</tspan>
+</text>
+<polyline points="1160,288 1460,288" fill="none" stroke="#CEDDE9" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="1310.0" y="299" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="21.7" font-weight="700" fill="#17334D">
+<tspan x="1310.0" dy="0">Prepare English content</tspan>
+</text>
+<text x="1310.0" y="337" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="16.0" font-weight="400" fill="#52697D">
+<tspan x="1310.0" dy="0">Clean, curate, review / translate</tspan>
+<tspan x="1310.0" dy="21.6">Attach source and scope metadata</tspan>
+</text>
+<polyline points="335,312 420,312" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="377" y="260" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="377" dy="0">Source</tspan>
+<tspan x="377" dy="22.950000000000003">content</tspan>
+</text>
+<polyline points="710,312 790,312" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="750" y="260" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="750" dy="0">Raw</tspan>
+<tspan x="750" dy="22.950000000000003">records</tspan>
+</text>
+<polyline points="1080,312 1160,312" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1120" y="260" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="1120" dy="0">Original</tspan>
+<tspan x="1120" dy="22.950000000000003">content</tspan>
+</text>
+<rect x="790" y="520" width="290" height="115" rx="0" fill="#ECF8F6" stroke="#087F8C" stroke-width="2"/>
+<polyline points="804,520 804,635" fill="none" stroke="#087F8C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="935.0" y="540" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17334D">
+<tspan x="935.0" dy="0">D2  English FAQs</tspan>
+</text>
+<text x="935.0" y="578" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52697D">
+<tspan x="935.0" dy="0">Curated FAQ records</tspan>
+<tspan x="935.0" dy="24.3">Source titles and URLs</tspan>
+</text>
+<rect x="1550" y="425" width="270" height="115" rx="0" fill="#ECF8F6" stroke="#087F8C" stroke-width="2"/>
+<polyline points="1564,425 1564,540" fill="none" stroke="#087F8C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="1685.0" y="445" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17334D">
+<tspan x="1685.0" dy="0">D3  English policies</tspan>
+</text>
+<text x="1685.0" y="483" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52697D">
+<tspan x="1685.0" dy="0">Prepared policy text</tspan>
+<tspan x="1685.0" dy="24.3">Source version / hash</tspan>
+</text>
+<rect x="1160" y="520" width="300" height="145" rx="14" fill="#FFFFFF" stroke="#1769AA" stroke-width="2"/>
+<text x="1178" y="532" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1769AA">
+<tspan x="1178" dy="0">3.0</tspan>
+</text>
+<polyline points="1160,558 1460,558" fill="none" stroke="#CEDDE9" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="1310.0" y="569" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17334D">
+<tspan x="1310.0" dy="0">Build policy index</tspan>
+</text>
+<text x="1310.0" y="607" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52697D">
+<tspan x="1310.0" dy="0">Split sections / paragraphs</tspan>
+<tspan x="1310.0" dy="24.3">Add search terms and context</tspan>
+</text>
+<rect x="1160" y="690" width="300" height="90" rx="0" fill="#ECF8F6" stroke="#087F8C" stroke-width="2"/>
+<polyline points="1174,690 1174,780" fill="none" stroke="#087F8C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="1310.0" y="710" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17334D">
+<tspan x="1310.0" dy="0">D4  Policy index</tspan>
+</text>
+<text x="1310.0" y="748" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52697D">
+<tspan x="1310.0" dy="0">English chunks + provenance</tspan>
+</text>
+<polyline points="1235,395 1235,455 935,455 935,520" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="985" y="425" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="985" dy="0">Reviewed English FAQs</tspan>
+</text>
+<polyline points="1460,320 1685,320 1685,425" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1650" y="277" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="1650" dy="0">Reviewed English policies</tspan>
+</text>
+<polyline points="1550,482 1510,482 1510,592 1460,592" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1630" y="563" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="1630" dy="0">English text</tspan>
+</text>
+<polyline points="1310,665 1310,690" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1430" y="667" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="1430" dy="0">Indexed chunks</tspan>
+</text>
+<rect x="35" y="875" width="1830" height="345" rx="18" fill="#EFF6FC" stroke="#CEDDE9" stroke-width="2"/>
+<text x="59" y="895" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1769AA">
+<tspan x="59" dy="0">B. ONLINE QUESTION ANSWERING — NO LIVE CRAWLING</tspan>
+</text>
+<rect x="75" y="960" width="260" height="120" rx="0" fill="#FFFFFF" stroke="#1769AA" stroke-width="2"/>
+<text x="205.0" y="980" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17334D">
+<tspan x="205.0" dy="0">Students / parents</tspan>
+</text>
+<text x="205.0" y="1018" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52697D">
+<tspan x="205.0" dy="0">English chat interface</tspan>
+</text>
+<rect x="420" y="950" width="290" height="150" rx="14" fill="#FFFFFF" stroke="#1769AA" stroke-width="2"/>
+<text x="438" y="962" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1769AA">
+<tspan x="438" dy="0">4.0</tspan>
+</text>
+<polyline points="420,988 710,988" fill="none" stroke="#CEDDE9" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="565.0" y="999" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17334D">
+<tspan x="565.0" dy="0">Handle chat request</tspan>
+</text>
+<text x="565.0" y="1037" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="15.4" font-weight="400" fill="#52697D">
+<tspan x="565.0" dy="0">React UI + FastAPI</tspan>
+<tspan x="565.0" dy="20.790000000000003">Validate question; return response</tspan>
+</text>
+<rect x="800" y="950" width="300" height="150" rx="14" fill="#FFFFFF" stroke="#1769AA" stroke-width="2"/>
+<text x="818" y="962" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1769AA">
+<tspan x="818" dy="0">5.0</tspan>
+</text>
+<polyline points="800,988 1100,988" fill="none" stroke="#CEDDE9" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="950.0" y="999" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17334D">
+<tspan x="950.0" dy="0">Retrieve evidence</tspan>
+</text>
+<text x="950.0" y="1037" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52697D">
+<tspan x="950.0" dy="0">Search FAQs / policy sections</tspan>
+<tspan x="950.0" dy="24.3">Filter scope and rank matches</tspan>
+</text>
+<rect x="1190" y="950" width="300" height="150" rx="14" fill="#FFFFFF" stroke="#1769AA" stroke-width="2"/>
+<text x="1208" y="962" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1769AA">
+<tspan x="1208" dy="0">6.0</tspan>
+</text>
+<polyline points="1190,988 1490,988" fill="none" stroke="#CEDDE9" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="1340.0" y="999" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17334D">
+<tspan x="1340.0" dy="0">Compose answer</tspan>
+</text>
+<text x="1340.0" y="1037" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52697D">
+<tspan x="1340.0" dy="0">Select supported evidence</tspan>
+<tspan x="1340.0" dy="24.3">Generate or use local fallback</tspan>
+</text>
+<rect x="1580" y="960" width="245" height="120" rx="0" fill="#FFFFFF" stroke="#1769AA" stroke-width="2"/>
+<text x="1702.5" y="980" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17334D">
+<tspan x="1702.5" dy="0">GLM API</tspan>
+</text>
+<text x="1702.5" y="1018" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17.6" font-weight="400" fill="#52697D">
+<tspan x="1702.5" dy="0">External text generation</tspan>
+</text>
+<polyline points="335,987 420,987" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="377" y="953" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="377" dy="0">Question</tspan>
+</text>
+<polyline points="420,1060 335,1060" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="377" y="1080" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="377" dy="0">Answer +</tspan>
+<tspan x="377" dy="22.950000000000003">sources</tspan>
+</text>
+<polyline points="710,1020 800,1020" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="755" y="891" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="755" dy="0">Validated</tspan>
+<tspan x="755" dy="22.950000000000003">question</tspan>
+</text>
+<polyline points="1100,1020 1190,1020" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1145" y="891" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="1145" dy="0">Question +</tspan>
+<tspan x="1145" dy="22.950000000000003">matched records</tspan>
+</text>
+<polyline points="1490,987 1580,987" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1535" y="919" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="1535" dy="0">Question + evidence</tspan>
+</text>
+<polyline points="1580,1055 1490,1055" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1540" y="1090" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="1540" dy="0">Generated text</tspan>
+</text>
+<polyline points="935,635 935,950" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="850" y="820" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="850" dy="0">FAQ records</tspan>
+</text>
+<polyline points="1310,780 1310,840 1035,840 1035,950" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1140" y="810" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="1140" dy="0">Policy chunks + scope context</tspan>
+</text>
+<polyline points="1340,1100 1340,1165 565,1165 565,1100" fill="none" stroke="#607B91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="960" y="1177" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#52697D">
+<tspan x="960" dy="0">Response text + sources + answer mode + retrieval counts</tspan>
+</text>
+<text x="75" y="1250" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1769AA">
+<tspan x="75" dy="0">ANSWER OUTCOMES</tspan>
+</text>
+<text x="75" y="1282" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#52697D">
+<tspan x="75" dy="0">Relevant evidence + successful GLM call → generated answer. No sufficiently relevant evidence → fixed fallback; no GLM call.</tspan>
+</text>
+<text x="75" y="1316" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#52697D">
+<tspan x="75" dy="0">GLM disabled / failed → available FAQ text and/or a English policy excerpts. Reference-only records return official page links.</tspan>
+</text>
+<text x="75" y="1350" dominant-baseline="text-before-edge" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#52697D">
+<tspan x="75" dy="0">D1 and D3 support policy-index hash checks. Chinese raw text stays outside model evidence; English policy chunks may be retrieved.</tspan>
+</text>
+</svg>

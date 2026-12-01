@@ -1,0 +1,16 @@
+[
+  {
+    "id": "admissions_001",
+    "category": "admissions",
+    "subcategory": "application_process",
+    "question": "How can I apply for undergraduate admission?",
+    "alternative_questions": [
+      "How do I apply to BNBU?"
+    ],
+    "answer": "REPLACE WITH AN ENGLISH ANSWER VERIFIED AGAINST AN OFFICIAL SOURCE",
+    "source_title": "REPLACE WITH THE OFFICIAL PAGE TITLE",
+    "source_url": "https://example.invalid/replace-with-official-source",
+    "applicable_year": "REPLACE IF APPLICABLE",
+    "collected_at": "YYYY-MM-DD"
+  }
+]

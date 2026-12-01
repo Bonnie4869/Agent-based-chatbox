@@ -1,0 +1,33 @@
+{
+  "output_dir": "knowledge_base/raw/campus",
+  "download_media": false,
+  "pages": [
+    {
+      "id": "campus_construction",
+      "enabled": true,
+      "url": "https://foundation.bnbu.edu.cn/jzxm/xyjs.htm",
+      "language": "zh",
+      "mode": "article",
+      "content_selector": "div.Section1",
+      "note": "Historical construction overview. Planned dates do not establish actual completion or opening."
+    },
+    {
+      "id": "campus_map",
+      "enabled": true,
+      "url": "https://bnbu.edu.cn/en/campus_life/Campus_Map.htm",
+      "language": "en",
+      "mode": "link_only",
+      "title": "BNBU Campus Map",
+      "description": "Official campus map page supplied as a reference link; map images and building coordinates are not extracted."
+    },
+    {
+      "id": "campus_photos",
+      "enabled": true,
+      "url": "https://bnbu.edu.cn/en/campus_life/campus_photos.htm",
+      "language": "en",
+      "mode": "link_only",
+      "title": "BNBU Campus Photos",
+      "description": "Official campus photos page supplied as a reference link; no photo files or gallery contents are downloaded."
+    }
+  ]
+}

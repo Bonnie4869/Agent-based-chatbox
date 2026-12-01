@@ -1,0 +1,40 @@
+{
+  "output_dir": "knowledge_base/raw/extracted",
+  "pages": [
+    {
+      "id": "admissions_faq",
+      "enabled": true,
+      "url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+      "local_file": "knowledge_base/raw/html/admissions_faq.html",
+      "language": "zh",
+      "selectors": {
+        "item": "li.item",
+        "question": "div.title",
+        "answer": "div.content"
+      }
+    },
+    {
+      "id": "admissions_other_questions",
+      "enabled": false,
+      "url": "https://admission.bnbu.edu.cn/NCEE/QandA/others.htm",
+      "local_file": "knowledge_base/raw/html/admissions_other_questions.html",
+      "language": "zh",
+      "selectors": {
+        "item": "li.item",
+        "question": "div.title",
+        "answer": "div.content"
+      }
+    },
+    {
+      "id": "admissions_guide_international",
+      "enabled": true,
+      "url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+      "local_file": "knowledge_base/raw/html/admissions_guide_international.html",
+      "language": "en",
+      "selectors": {
+        "container": "div.editor-content"
+      },
+      "extractor": "qa_paragraphs"
+    }
+  ]
+}

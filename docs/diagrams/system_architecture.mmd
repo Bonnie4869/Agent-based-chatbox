@@ -1,0 +1,33 @@
+flowchart LR
+    U["Prospective students and parents"]
+    subgraph WEB["Local web application"]
+        UI["React + TypeScript chat interface"]
+        API["FastAPI: POST /api/chat<br/>Input validation and AgentService"]
+        R["English retrieval<br/>FAQ lexical matching + policy section search<br/>Scope filters and relevance scoring"]
+        A["Answer handling<br/>Merge evidence + English prompt<br/>Generate or return a local fallback"]
+        KB[("English knowledge base<br/>faq.json + document_index.json<br/>53 FAQs; 5 policies; 79 chunks")]
+        UI -->|Question JSON| API
+        API -->|Validated question| R
+        KB -->|English records and policy context| R
+        R -->|Question and relevant evidence| A
+        A -->|English answer, sources and answer mode| UI
+    end
+    U -->|Question| UI
+    UI -->|Displayed answer and sources| U
+    M["External GLM API<br/>Zhipu glm-4.7-flash"]
+    A -->|Question and selected evidence only| M
+    M -->|Generated text, if successful| A
+    subgraph PREP["Manual / offline preparation"]
+        S["Official BNBU public sources"]
+        C["Bounded collection<br/>Designated URLs or saved HTML<br/>Link-only records retain URLs"]
+        RAW[("Raw source archive<br/>Original HTML and source JSON")]
+        EN["Clean, curate, review and translate<br/>English content + source and scope metadata"]
+        PUB["Save English FAQs directly<br/>Split English policies and build index"]
+        S -->|Public content or reference URL| C
+        C -->|Original records| RAW
+        RAW -->|Source text for review| EN
+        EN -->|Reviewed English content| PUB
+    end
+    PUB -->|Updated local knowledge files| KB
+    RULES["No sufficiently relevant evidence: fixed English fallback; no model call.<br/>GLM disabled or failed: available FAQ text and/or English policy excerpts.<br/>No live crawling, embeddings, vector database or model training."]
+    A -.-> RULES

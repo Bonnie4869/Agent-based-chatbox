@@ -1,0 +1,30 @@
+{
+  "output_dir": "knowledge_base/raw/accommodation",
+  "download_media": false,
+  "pages": [
+    {
+      "id": "accommodation_phase_one",
+      "enabled": true,
+      "url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hall_facilities/phase_campus_1.htm",
+      "language": "en",
+      "mode": "article",
+      "content_selector": "div.col-md-9"
+    },
+    {
+      "id": "accommodation_phase_two",
+      "enabled": true,
+      "url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hall_facilities/phase_campus_2.htm",
+      "language": "en",
+      "mode": "article",
+      "content_selector": "div.col-md-9"
+    },
+    {
+      "id": "accommodation_overview",
+      "enabled": true,
+      "url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hostel_life/overview.htm",
+      "language": "en",
+      "mode": "article",
+      "content_selector": "div.col-md-9"
+    }
+  ]
+}

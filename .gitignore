@@ -1,0 +1,16 @@
+.venv/
+.pnpm-store/
+**/node_modules/
+**/dist/
+**/__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.idea/
+.pytest_cache/
+.ruff_cache/
+*.log
+frontend/*.tsbuildinfo
+
+.qa/

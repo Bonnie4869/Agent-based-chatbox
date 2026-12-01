@@ -1,0 +1,42 @@
+{
+  "recorded_at": "2026-11-29T22:38:38+08:00",
+  "successful_pages": 7,
+  "failed_pages": 0,
+  "pages": [
+    {
+      "id": "programmes_admissions",
+      "status": "ok",
+      "mode": "article"
+    },
+    {
+      "id": "programme_handbook",
+      "status": "ok",
+      "mode": "article"
+    },
+    {
+      "id": "programmes_fbm",
+      "status": "ok",
+      "mode": "article"
+    },
+    {
+      "id": "programmes_scc",
+      "status": "ok",
+      "mode": "article"
+    },
+    {
+      "id": "programmes_fhss",
+      "status": "ok",
+      "mode": "article"
+    },
+    {
+      "id": "programmes_fst",
+      "status": "ok",
+      "mode": "article"
+    },
+    {
+      "id": "undergraduate_handbook_2026",
+      "status": "ok",
+      "mode": "link_only"
+    }
+  ]
+}

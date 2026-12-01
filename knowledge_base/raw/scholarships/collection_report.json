@@ -1,0 +1,44 @@
+{
+  "index_url": "https://sao.bnbu.edu.cn/campus/scholarships/announcements.htm",
+  "collected_at": "2026-11-29T16:46:36+08:00",
+  "matched_detail_pages": 5,
+  "successful_pages": 5,
+  "failed_pages": 0,
+  "pages": [
+    {
+      "title": "北师香港浸会大学本科学生资助政策简介（2026年6月）",
+      "url": "https://sao.bnbu.edu.cn/info/1123/3341.htm",
+      "id": "sao_scholarship_3341",
+      "status": "ok",
+      "text_characters": 2731
+    },
+    {
+      "title": "北师香港浸会大学【校长荣誉奖学金】及【院长推荐奖学金】评选办法（适用于2025-2026学年）",
+      "url": "https://sao.bnbu.edu.cn/info/1123/7789.htm",
+      "id": "sao_scholarship_7789",
+      "status": "ok",
+      "text_characters": 8006
+    },
+    {
+      "title": "北师香港浸会大学一等奖学金、二等奖学金评选办法（适用于2025-2026学年）",
+      "url": "https://sao.bnbu.edu.cn/info/1123/7779.htm",
+      "id": "sao_scholarship_7779",
+      "status": "ok",
+      "text_characters": 5682
+    },
+    {
+      "title": "北师香港浸会大学国家奖学金实施办法",
+      "url": "https://sao.bnbu.edu.cn/info/1123/7489.htm",
+      "id": "sao_scholarship_7489",
+      "status": "ok",
+      "text_characters": 2684
+    },
+    {
+      "title": "北师香港浸会大学2026年奖助学金一览表（*信息不定期更新）",
+      "url": "https://sao.bnbu.edu.cn/info/1123/4209.htm",
+      "id": "sao_scholarship_4209",
+      "status": "ok",
+      "text_characters": 6177
+    }
+  ]
+}

@@ -1,0 +1,1188 @@
+{
+  "width": 1900,
+  "height": 1420,
+  "elements": [
+    {
+      "type": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1900,
+      "h": 1420,
+      "fill": "#FFFFFF",
+      "stroke": "#FFFFFF",
+      "radius": 0
+    },
+    {
+      "type": "rect",
+      "x": 60,
+      "y": 48,
+      "w": 10,
+      "h": 60,
+      "fill": "#087F8C",
+      "stroke": "#087F8C",
+      "radius": 0
+    },
+    {
+      "type": "text",
+      "x": 92,
+      "y": 53,
+      "value": "BNBU Information Chatbot | Data Flow Diagram",
+      "size": 34,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "start"
+    },
+    {
+      "type": "text",
+      "x": 92,
+      "y": 105,
+      "value": "Level 1 \u2022 Numbered processes, external entities and labelled local data stores",
+      "size": 20,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "start"
+    },
+    {
+      "type": "rect",
+      "x": 35,
+      "y": 180,
+      "w": 1830,
+      "h": 615,
+      "fill": "#ECF8F6",
+      "stroke": "#CEDDE9",
+      "radius": 18
+    },
+    {
+      "type": "text",
+      "x": 59,
+      "y": 200,
+      "value": "A. OFFLINE DATA PREPARATION \u2014 MANUALLY INITIATED",
+      "size": 17,
+      "color": "#1769AA",
+      "bold": true,
+      "anchor": "start"
+    },
+    {
+      "type": "rect",
+      "x": 75,
+      "y": 250,
+      "w": 260,
+      "h": 125,
+      "fill": "#FFFFFF",
+      "stroke": "#1769AA",
+      "radius": 0
+    },
+    {
+      "type": "text",
+      "x": 205.0,
+      "y": 270,
+      "value": "Official BNBU sources",
+      "size": 20.0,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 205.0,
+      "y": 308,
+      "value": "Public pages, documents\nand reference URLs",
+      "size": 18,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "rect",
+      "x": 420,
+      "y": 250,
+      "w": 290,
+      "h": 145,
+      "fill": "#FFFFFF",
+      "stroke": "#1769AA",
+      "radius": 14
+    },
+    {
+      "type": "text",
+      "x": 438,
+      "y": 262,
+      "value": "1.0",
+      "size": 16,
+      "color": "#1769AA",
+      "bold": true,
+      "anchor": "start"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          420,
+          288
+        ],
+        [
+          710,
+          288
+        ]
+      ],
+      "color": "#CEDDE9",
+      "arrow": false,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 565.0,
+      "y": 299,
+      "value": "Collect sources",
+      "size": 22,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 565.0,
+      "y": 337,
+      "value": "Fetch designated HTML\nor record link-only URLs",
+      "size": 18,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "rect",
+      "x": 790,
+      "y": 250,
+      "w": 290,
+      "h": 125,
+      "fill": "#ECF8F6",
+      "stroke": "#087F8C",
+      "radius": 0
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          804,
+          250
+        ],
+        [
+          804,
+          375
+        ]
+      ],
+      "color": "#087F8C",
+      "arrow": false,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 935.0,
+      "y": 270,
+      "value": "D1  Raw archive",
+      "size": 22,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 935.0,
+      "y": 308,
+      "value": "Original HTML and source JSON\nChinese retained as provenance",
+      "size": 16.8,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "rect",
+      "x": 1160,
+      "y": 250,
+      "w": 300,
+      "h": 145,
+      "fill": "#FFFFFF",
+      "stroke": "#1769AA",
+      "radius": 14
+    },
+    {
+      "type": "text",
+      "x": 1178,
+      "y": 262,
+      "value": "2.0",
+      "size": 16,
+      "color": "#1769AA",
+      "bold": true,
+      "anchor": "start"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1160,
+          288
+        ],
+        [
+          1460,
+          288
+        ]
+      ],
+      "color": "#CEDDE9",
+      "arrow": false,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1310.0,
+      "y": 299,
+      "value": "Prepare English content",
+      "size": 21.7,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 1310.0,
+      "y": 337,
+      "value": "Clean, curate, review / translate\nAttach source and scope metadata",
+      "size": 16.0,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          335,
+          312
+        ],
+        [
+          420,
+          312
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 377,
+      "y": 260,
+      "value": "Source\ncontent",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          710,
+          312
+        ],
+        [
+          790,
+          312
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 750,
+      "y": 260,
+      "value": "Raw\nrecords",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1080,
+          312
+        ],
+        [
+          1160,
+          312
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1120,
+      "y": 260,
+      "value": "Original\ncontent",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "rect",
+      "x": 790,
+      "y": 520,
+      "w": 290,
+      "h": 115,
+      "fill": "#ECF8F6",
+      "stroke": "#087F8C",
+      "radius": 0
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          804,
+          520
+        ],
+        [
+          804,
+          635
+        ]
+      ],
+      "color": "#087F8C",
+      "arrow": false,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 935.0,
+      "y": 540,
+      "value": "D2  English FAQs",
+      "size": 22,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 935.0,
+      "y": 578,
+      "value": "Curated FAQ records\nSource titles and URLs",
+      "size": 18,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "rect",
+      "x": 1550,
+      "y": 425,
+      "w": 270,
+      "h": 115,
+      "fill": "#ECF8F6",
+      "stroke": "#087F8C",
+      "radius": 0
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1564,
+          425
+        ],
+        [
+          1564,
+          540
+        ]
+      ],
+      "color": "#087F8C",
+      "arrow": false,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1685.0,
+      "y": 445,
+      "value": "D3  English policies",
+      "size": 22,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 1685.0,
+      "y": 483,
+      "value": "Prepared policy text\nSource version / hash",
+      "size": 18,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "rect",
+      "x": 1160,
+      "y": 520,
+      "w": 300,
+      "h": 145,
+      "fill": "#FFFFFF",
+      "stroke": "#1769AA",
+      "radius": 14
+    },
+    {
+      "type": "text",
+      "x": 1178,
+      "y": 532,
+      "value": "3.0",
+      "size": 16,
+      "color": "#1769AA",
+      "bold": true,
+      "anchor": "start"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1160,
+          558
+        ],
+        [
+          1460,
+          558
+        ]
+      ],
+      "color": "#CEDDE9",
+      "arrow": false,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1310.0,
+      "y": 569,
+      "value": "Build policy index",
+      "size": 22,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 1310.0,
+      "y": 607,
+      "value": "Split sections / paragraphs\nAdd search terms and context",
+      "size": 18,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "rect",
+      "x": 1160,
+      "y": 690,
+      "w": 300,
+      "h": 90,
+      "fill": "#ECF8F6",
+      "stroke": "#087F8C",
+      "radius": 0
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1174,
+          690
+        ],
+        [
+          1174,
+          780
+        ]
+      ],
+      "color": "#087F8C",
+      "arrow": false,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1310.0,
+      "y": 710,
+      "value": "D4  Policy index",
+      "size": 22,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 1310.0,
+      "y": 748,
+      "value": "English chunks + provenance",
+      "size": 18,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1235,
+          395
+        ],
+        [
+          1235,
+          455
+        ],
+        [
+          935,
+          455
+        ],
+        [
+          935,
+          520
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 985,
+      "y": 425,
+      "value": "Reviewed English FAQs",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1460,
+          320
+        ],
+        [
+          1685,
+          320
+        ],
+        [
+          1685,
+          425
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1650,
+      "y": 277,
+      "value": "Reviewed English policies",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1550,
+          482
+        ],
+        [
+          1510,
+          482
+        ],
+        [
+          1510,
+          592
+        ],
+        [
+          1460,
+          592
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1630,
+      "y": 563,
+      "value": "English text",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1310,
+          665
+        ],
+        [
+          1310,
+          690
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1430,
+      "y": 667,
+      "value": "Indexed chunks",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "rect",
+      "x": 35,
+      "y": 875,
+      "w": 1830,
+      "h": 345,
+      "fill": "#EFF6FC",
+      "stroke": "#CEDDE9",
+      "radius": 18
+    },
+    {
+      "type": "text",
+      "x": 59,
+      "y": 895,
+      "value": "B. ONLINE QUESTION ANSWERING \u2014 NO LIVE CRAWLING",
+      "size": 17,
+      "color": "#1769AA",
+      "bold": true,
+      "anchor": "start"
+    },
+    {
+      "type": "rect",
+      "x": 75,
+      "y": 960,
+      "w": 260,
+      "h": 120,
+      "fill": "#FFFFFF",
+      "stroke": "#1769AA",
+      "radius": 0
+    },
+    {
+      "type": "text",
+      "x": 205.0,
+      "y": 980,
+      "value": "Students / parents",
+      "size": 22,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 205.0,
+      "y": 1018,
+      "value": "English chat interface",
+      "size": 18,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "rect",
+      "x": 420,
+      "y": 950,
+      "w": 290,
+      "h": 150,
+      "fill": "#FFFFFF",
+      "stroke": "#1769AA",
+      "radius": 14
+    },
+    {
+      "type": "text",
+      "x": 438,
+      "y": 962,
+      "value": "4.0",
+      "size": 16,
+      "color": "#1769AA",
+      "bold": true,
+      "anchor": "start"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          420,
+          988
+        ],
+        [
+          710,
+          988
+        ]
+      ],
+      "color": "#CEDDE9",
+      "arrow": false,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 565.0,
+      "y": 999,
+      "value": "Handle chat request",
+      "size": 22,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 565.0,
+      "y": 1037,
+      "value": "React UI + FastAPI\nValidate question; return response",
+      "size": 15.4,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "rect",
+      "x": 800,
+      "y": 950,
+      "w": 300,
+      "h": 150,
+      "fill": "#FFFFFF",
+      "stroke": "#1769AA",
+      "radius": 14
+    },
+    {
+      "type": "text",
+      "x": 818,
+      "y": 962,
+      "value": "5.0",
+      "size": 16,
+      "color": "#1769AA",
+      "bold": true,
+      "anchor": "start"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          800,
+          988
+        ],
+        [
+          1100,
+          988
+        ]
+      ],
+      "color": "#CEDDE9",
+      "arrow": false,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 950.0,
+      "y": 999,
+      "value": "Retrieve evidence",
+      "size": 22,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 950.0,
+      "y": 1037,
+      "value": "Search FAQs / policy sections\nFilter scope and rank matches",
+      "size": 18,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "rect",
+      "x": 1190,
+      "y": 950,
+      "w": 300,
+      "h": 150,
+      "fill": "#FFFFFF",
+      "stroke": "#1769AA",
+      "radius": 14
+    },
+    {
+      "type": "text",
+      "x": 1208,
+      "y": 962,
+      "value": "6.0",
+      "size": 16,
+      "color": "#1769AA",
+      "bold": true,
+      "anchor": "start"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1190,
+          988
+        ],
+        [
+          1490,
+          988
+        ]
+      ],
+      "color": "#CEDDE9",
+      "arrow": false,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1340.0,
+      "y": 999,
+      "value": "Compose answer",
+      "size": 22,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 1340.0,
+      "y": 1037,
+      "value": "Select supported evidence\nGenerate or use local fallback",
+      "size": 18,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "rect",
+      "x": 1580,
+      "y": 960,
+      "w": 245,
+      "h": 120,
+      "fill": "#FFFFFF",
+      "stroke": "#1769AA",
+      "radius": 0
+    },
+    {
+      "type": "text",
+      "x": 1702.5,
+      "y": 980,
+      "value": "GLM API",
+      "size": 22,
+      "color": "#17334D",
+      "bold": true,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 1702.5,
+      "y": 1018,
+      "value": "External text generation",
+      "size": 17.6,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          335,
+          987
+        ],
+        [
+          420,
+          987
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 377,
+      "y": 953,
+      "value": "Question",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          420,
+          1060
+        ],
+        [
+          335,
+          1060
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 377,
+      "y": 1080,
+      "value": "Answer +\nsources",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          710,
+          1020
+        ],
+        [
+          800,
+          1020
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 755,
+      "y": 891,
+      "value": "Validated\nquestion",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1100,
+          1020
+        ],
+        [
+          1190,
+          1020
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1145,
+      "y": 891,
+      "value": "Question +\nmatched records",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1490,
+          987
+        ],
+        [
+          1580,
+          987
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1535,
+      "y": 919,
+      "value": "Question + evidence",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1580,
+          1055
+        ],
+        [
+          1490,
+          1055
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1540,
+      "y": 1090,
+      "value": "Generated text",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          935,
+          635
+        ],
+        [
+          935,
+          950
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 850,
+      "y": 820,
+      "value": "FAQ records",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1310,
+          780
+        ],
+        [
+          1310,
+          840
+        ],
+        [
+          1035,
+          840
+        ],
+        [
+          1035,
+          950
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 1140,
+      "y": 810,
+      "value": "Policy chunks + scope context",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "line",
+      "points": [
+        [
+          1340,
+          1100
+        ],
+        [
+          1340,
+          1165
+        ],
+        [
+          565,
+          1165
+        ],
+        [
+          565,
+          1100
+        ]
+      ],
+      "color": "#607B91",
+      "arrow": true,
+      "dashed": false
+    },
+    {
+      "type": "text",
+      "x": 960,
+      "y": 1177,
+      "value": "Response text + sources + answer mode + retrieval counts",
+      "size": 17,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "middle"
+    },
+    {
+      "type": "text",
+      "x": 75,
+      "y": 1250,
+      "value": "ANSWER OUTCOMES",
+      "size": 17,
+      "color": "#1769AA",
+      "bold": true,
+      "anchor": "start"
+    },
+    {
+      "type": "text",
+      "x": 75,
+      "y": 1282,
+      "value": "Relevant evidence + successful GLM call \u2192 generated answer. No sufficiently relevant evidence \u2192 fixed fallback; no GLM call.",
+      "size": 20,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "start"
+    },
+    {
+      "type": "text",
+      "x": 75,
+      "y": 1316,
+      "value": "GLM disabled / failed \u2192 available FAQ text and/or a English policy excerpts. Reference-only records return official page links.",
+      "size": 20,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "start"
+    },
+    {
+      "type": "text",
+      "x": 75,
+      "y": 1350,
+      "value": "D1 and D3 support policy-index hash checks. Chinese raw text stays outside model evidence; English policy chunks may be retrieved.",
+      "size": 19,
+      "color": "#52697D",
+      "bold": false,
+      "anchor": "start"
+    }
+  ]
+}

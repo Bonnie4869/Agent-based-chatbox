@@ -1,0 +1,11 @@
+{
+  "index_url": "https://sao.bnbu.edu.cn/campus/scholarships/announcements.htm",
+  "index_file": "knowledge_base/raw/html/scholarships_index.html",
+  "output_dir": "knowledge_base/raw/scholarships",
+  "link_selector": "a.pro-title",
+  "detail_path_pattern": "^/info/1123/[0-9]+\\.htm$",
+  "include_title_keywords": ["政策简介", "评选办法", "实施办法", "一览表"],
+  "exclude_title_keywords": ["名单", "公示", "评选结果"],
+  "max_detail_pages": 6,
+  "detail_content_selector": "div.v_news_content"
+}

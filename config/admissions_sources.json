@@ -1,0 +1,15 @@
+{
+  "output_dir": "knowledge_base/raw/admissions",
+  "download_media": false,
+  "pages": [
+    {
+      "id": "undergraduate_policy_index",
+      "enabled": true,
+      "url": "https://admission.bnbu.edu.cn/policy_news/admission_policy.htm",
+      "language": "zh",
+      "mode": "link_only",
+      "title": "BNBU Undergraduate Admissions Policies",
+      "description": "Official undergraduate admissions policy index. Applicants should select the charter or regulations for their applicant category, entry year and province where applicable. This record retains the index URL without extracting its policy detail pages."
+    }
+  ]
+}

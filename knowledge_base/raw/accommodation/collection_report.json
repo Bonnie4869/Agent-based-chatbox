@@ -1,0 +1,22 @@
+{
+  "recorded_at": "2026-11-29T22:24:04+08:00",
+  "successful_pages": 3,
+  "failed_pages": 0,
+  "pages": [
+    {
+      "id": "accommodation_phase_one",
+      "status": "ok",
+      "mode": "article"
+    },
+    {
+      "id": "accommodation_phase_two",
+      "status": "ok",
+      "mode": "article"
+    },
+    {
+      "id": "accommodation_overview",
+      "status": "ok",
+      "mode": "article"
+    }
+  ]
+}

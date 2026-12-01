@@ -1,0 +1,36 @@
+flowchart TB
+    S["External entity: Official BNBU sources"]
+    U["External entity: Prospective students and parents"]
+    GLM["External entity: GLM API"]
+    subgraph OFF["Offline data preparation — manually initiated"]
+        P1("1.0 Collect sources<br/>Designated HTML or reference URLs")
+        D1[("D1 Raw archive<br/>Original HTML and source JSON")]
+        P2("2.0 Prepare English content<br/>Clean, curate, review or translate")
+        D2[("D2 English FAQs<br/>Curated records and source links")]
+        D3[("D3 English policies<br/>Reviewed content and source metadata")]
+        P3("3.0 Build policy index<br/>Split sections; add terms and context")
+        D4[("D4 Policy index<br/>English chunks and provenance")]
+        P1 -->|Raw records| D1
+        D1 -->|Original content| P2
+        P2 -->|Reviewed English FAQs| D2
+        P2 -->|Reviewed English policies| D3
+        D3 -->|English text| P3
+        P3 -->|Indexed chunks| D4
+    end
+    S -->|Public content or reference URLs| P1
+    subgraph ONLINE["Online question answering — no live crawling"]
+        P4("4.0 Handle chat request<br/>React UI and FastAPI")
+        P5("5.0 Retrieve evidence<br/>Search, filter scope and rank matches")
+        P6("6.0 Compose answer<br/>Generate or use local fallback")
+        P4 -->|Validated question| P5
+        P5 -->|Question and retrieval results| P6
+        P6 -->|Response text, sources, answer mode and counts| P4
+    end
+    U -->|Question| P4
+    P4 -->|Displayed English answer and sources| U
+    D2 -->|FAQ records| P5
+    D4 -->|Policy chunks and scope context| P5
+    P6 -->|Question and selected evidence when generation is enabled| GLM
+    GLM -->|Generated text when successful| P6
+    RULES["No relevant evidence: fixed fallback; no GLM call.<br/>GLM disabled or failed: available FAQ text and/or English policy excerpts.<br/>Link-only records provide official page URLs, without crawling their details."]
+    P6 -.-> RULES

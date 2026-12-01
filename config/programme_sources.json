@@ -1,0 +1,63 @@
+{
+  "output_dir": "knowledge_base/raw/programmes",
+  "download_media": false,
+  "pages": [
+    {
+      "id": "programmes_admissions",
+      "url": "https://admission.bnbu.edu.cn/ido/programmes_courses.htm",
+      "content_selector": "div.welcome-wrap",
+      "enabled": true,
+      "language": "en",
+      "mode": "article"
+    },
+    {
+      "id": "programme_handbook",
+      "url": "https://ar.bnbu.edu.cn/current_students/student_handbook/programme_handbook.htm",
+      "content_selector": "body",
+      "enabled": true,
+      "language": "en",
+      "mode": "article"
+    },
+    {
+      "id": "programmes_fbm",
+      "url": "https://fbm.bnbu.edu.cn/en/",
+      "content_selector": "body",
+      "enabled": true,
+      "language": "en",
+      "mode": "article"
+    },
+    {
+      "id": "programmes_scc",
+      "url": "https://scc.bnbu.edu.cn/en/",
+      "content_selector": "body",
+      "enabled": true,
+      "language": "en",
+      "mode": "article"
+    },
+    {
+      "id": "programmes_fhss",
+      "url": "https://fhss.bnbu.edu.cn/en/",
+      "content_selector": "body",
+      "enabled": true,
+      "language": "en",
+      "mode": "article"
+    },
+    {
+      "id": "programmes_fst",
+      "url": "https://fst.bnbu.edu.cn/en/",
+      "content_selector": "body",
+      "enabled": true,
+      "language": "en",
+      "mode": "article"
+    },
+    {
+      "id": "undergraduate_handbook_2026",
+      "enabled": true,
+      "url": "https://ar.bnbu.edu.cn/info/1020/4237.htm",
+      "language": "en",
+      "mode": "link_only",
+      "title": "Undergraduate Handbook 2026-2027 (for 2026 Admission)",
+      "description": "Reference URL identified from the saved official HTML supplied by the user. This edition is for 2026 admission. No handbook detail pages, course contents, attachments or images are collected."
+    }
+  ]
+}

@@ -1,0 +1,1287 @@
+[
+  {
+    "id": "international_001",
+    "category": "admissions",
+    "subcategory": "eligibility",
+    "question": "Who can apply as an international undergraduate student?",
+    "alternative_questions": [
+      "Who is eligible for international admission?",
+      "Can I apply directly as an international student?"
+    ],
+    "answer": "For international applicants, if you belong to any of the following categories, you may apply for admission to the university as an International Student:\n1. You are an overseas student who enters mainland China for the purpose of education.\n2. You are a foreign student who lives in China on a non-immigrant visa/status.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_001",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_002",
+    "category": "admissions",
+    "subcategory": "application_deadlines",
+    "question": "What is the international application deadline for 2026 entry?",
+    "alternative_questions": [
+      "When should international applicants apply for 2026?",
+      "When is the 2026 international application deadline?"
+    ],
+    "answer": "For international applicants seeking 2026 entry, the published admissions information states an application deadline of May 15, 2026. It does not establish a deadline for 2027 or later entry.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_002",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": "2026",
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_003",
+    "category": "admissions",
+    "subcategory": "application_information",
+    "question": "Where can international applicants find 2026 application information?",
+    "alternative_questions": [
+      "Where is the international admissions information page for 2026?"
+    ],
+    "answer": "For 2026 international-student admission information, the admissions page directs applicants to: https://admission.bnbu.edu.cn/ido/programmes_courses.htm . It does not confirm information for later entry years.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_003",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": "2026",
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_004",
+    "category": "admissions",
+    "subcategory": "application_process",
+    "question": "How do I apply as an international undergraduate student?",
+    "alternative_questions": [
+      "How do international students apply to BNBU?",
+      "Where do I submit an international application?"
+    ],
+    "answer": "For international applicants, applicants are required to submit the completed application via the portal at https://p.bnbu.edu.cn/itraining/ido/login/index.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_004",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_005",
+    "category": "admissions",
+    "subcategory": "mature_applicants",
+    "question": "Can international mature applicants aged 25 apply without the standard qualifications?",
+    "alternative_questions": [
+      "What are the conditions for international mature applicants?",
+      "Can I apply as an international mature student?"
+    ],
+    "answer": "For international applicants, persons who do not possess the formal academic qualifications required by the University admission requirements but are aged 25 on 1st of September in the admission year may be granted exemption from the University Admission requirements provided that they:\n1. Have pursued an appropriate programme of study;\n2. Are able to show by acceptable evidence that they have achieved sufficient competence in their chosen field of study to justify admission;\n3. Can demonstrate their aptitude and suitability for a particular programme of study by virtue of their experience and maturity.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_005",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_006",
+    "category": "admissions",
+    "subcategory": "overseas_qualifications",
+    "question": "Where can I find entrance requirements for overseas qualifications?",
+    "alternative_questions": [
+      "What are the minimum entrance requirements for international applicants with overseas qualifications?"
+    ],
+    "answer": "For international applicants, please refer to the Admission Requirements for Applicants with Overseas Qualifications.\nOfficial reference: https://admission.bnbu.edu.cn/ido/Admission_Requirements/international_curricula.htm",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_006",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_007",
+    "category": "programmes",
+    "subcategory": "programme_information",
+    "question": "Where can I find BNBU undergraduate programme details?",
+    "alternative_questions": [
+      "Where is the undergraduate handbook and study plan?",
+      "Where can I find degree programme information?"
+    ],
+    "answer": "For programme and course details, consult the Academic Registry Programme Handbook page: https://ar.bnbu.edu.cn/current_students/student_handbook/programme_handbook.htm . Select the handbook corresponding to your admission year. The index lists separate admission-year editions; individual handbook contents and course requirements have not been extracted into this knowledge base.\n\nFor 2026 admission, use the Undergraduate Handbook 2026-2027: https://ar.bnbu.edu.cn/info/1020/4237.htm .",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_007",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29",
+    "supporting_sources": [
+      {
+        "source_title": "BNBU Academic Registry Programme Handbook",
+        "source_url": "https://ar.bnbu.edu.cn/current_students/student_handbook/programme_handbook.htm",
+        "source_file": "knowledge_base/raw/programmes/programme_handbook.json",
+        "source_record_id": "programme_handbook_001",
+        "applicant_group": "all",
+        "applicable_year": null
+      },
+      {
+        "source_title": "Undergraduate Handbook 2026-2027 (for 2026 Admission)",
+        "source_url": "https://ar.bnbu.edu.cn/info/1020/4237.htm",
+        "source_file": "knowledge_base/raw/programmes/undergraduate_handbook_2026.json",
+        "source_record_id": "undergraduate_handbook_2026_001",
+        "applicant_group": "all",
+        "applicable_year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "international_008",
+    "category": "admissions",
+    "subcategory": "english_requirements",
+    "question": "What are the English language requirements for international applicants?",
+    "alternative_questions": [
+      "What IELTS score do international applicants need?",
+      "What TOEFL score do international applicants need?",
+      "What are the minimum language requirements for international applicants?"
+    ],
+    "answer": "For international applicants, english Language Requirements\nTOEFL: Internet-based test (iBT)-Score: 79; or Paper-delivered test - a sum score of 60; or IELTS Academic: Overall Band: 6.0; or Other English language qualifications deemed acceptable by the University",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_008",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_009",
+    "category": "admissions",
+    "subcategory": "secondary_qualifications",
+    "question": "Can international applicants apply after Grade 12 or Grade 13?",
+    "alternative_questions": [
+      "Can I apply after completing Grade 12 as an international student?"
+    ],
+    "answer": "For international applicants, for non-local qualifications, applicants who have completed Grade 13 or Grade 12 with good grades, but without studying in a bachelor's degree programme for at least one year, may still be eligible to apply. Application for this type will be considered for admission on a case-by-case basis. For acceptable overseas qualifications, please refer to Admission Requirements for Applicants with Overseas Qualifications.\nOfficial reference: https://admission.bnbu.edu.cn/ido/Admission_Requirements/international_curricula.htm",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_009",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_010",
+    "category": "admissions",
+    "subcategory": "transfer_admission",
+    "question": "Can international applicants transfer into Year Two?",
+    "alternative_questions": [
+      "Can international students apply as transfer students?",
+      "What are international transfer admission requirements?"
+    ],
+    "answer": "For international applicants, you may apply for admission to Year Two if you have completed at least one year of full-time study of a three-year Honours Degree programme or two years of a four-year Honours Degree programme at a tertiary education institution recognized by BNBU. Upon successful admission, you may apply for the transfer of units for equivalent subjects at BNBU.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_010",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_011",
+    "category": "admissions",
+    "subcategory": "credit_transfer",
+    "question": "Can international students transfer credits from another institution?",
+    "alternative_questions": [
+      "How many credits can international students transfer?",
+      "Can international students transfer previously earned units?"
+    ],
+    "answer": "For international applicants, upon successful admission, you may apply for transfer of units for equivalent courses at BNBU. Under normal circumstances, students may be granted transfer units which amount to no more than one-third of the total units required for graduation. Furthermore, BNBU reserves the right to refuse to grant units for courses which are not deemed to be equivalent to BNBU courses and for courses with grades below the equivalence of grade C in BNBU grading system.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_011",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_012",
+    "category": "admissions",
+    "subcategory": "interview_requirements",
+    "question": "Do international undergraduate applicants need an interview?",
+    "alternative_questions": [
+      "Do all programmes require interviews for international applicants?",
+      "Are international applicants interviewed?"
+    ],
+    "answer": "For international applicants, under normal circumstances, shortlisted applicants will be invited to attend an interview. Interview arrangement may vary with programmes and subject to change.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_012",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_013",
+    "category": "admissions",
+    "subcategory": "interview_dates",
+    "question": "When are international admission interviews normally held?",
+    "alternative_questions": [
+      "When will international admission interviews be held?",
+      "What months are international admission interviews held?"
+    ],
+    "answer": "For international applicants, admission interviews will normally be held from November to May.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_013",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_014",
+    "category": "admissions",
+    "subcategory": "interview_notification",
+    "question": "How are international applicants notified about interviews?",
+    "alternative_questions": [
+      "Will international applicants receive interview details by email?"
+    ],
+    "answer": "For international applicants, we will notify you of the interview details e.g. date, time and venue, by email.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_014",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_015",
+    "category": "admissions",
+    "subcategory": "offer_notification",
+    "question": "How and when are international applicants notified of admission offers?",
+    "alternative_questions": [
+      "How will international applicants receive an admission offer?",
+      "When are international admission offers normally made?"
+    ],
+    "answer": "For international applicants, admission offers are normally made during December to June. If you are offered admission, you will be notified by email.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_015",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_016",
+    "category": "admissions",
+    "subcategory": "unsuccessful_applications",
+    "question": "When can international applicants assume their application was unsuccessful?",
+    "alternative_questions": [
+      "What if international applicants receive no admission notification by early August?"
+    ],
+    "answer": "For international applicants, admission offer will normally be made before July of the admission year. Applicants who do not receive any notification by early August can assume that their applications were unsuccessful.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_016",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_017",
+    "category": "accommodation",
+    "subcategory": "international_housing",
+    "question": "Is on-campus accommodation provided for international students?",
+    "alternative_questions": [
+      "Does BNBU provide housing for international students?",
+      "Can international students live on campus?"
+    ],
+    "answer": "For international applicants, upon successful admission, all international students will be provided with on-campus accommodations.",
+    "source_title": "BNBU International Student",
+    "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+    "source_record_id": "admissions_guide_international_017",
+    "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+    "source_language": "en",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "mainland_admissions_contact",
+    "category": "admissions",
+    "subcategory": "contact",
+    "question": "How can I contact the mainland undergraduate admissions office?",
+    "alternative_questions": [
+      "What is the mainland admissions telephone number?",
+      "How can parents contact undergraduate admissions?"
+    ],
+    "answer": "For mainland undergraduate admissions enquiries, the published admissions information lists +86 756 3620011, 3620022, 3620033, 3620044, 3620055, 3620066, 3620077 and 3620088.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_001",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "mainland",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "international_admissions_contact",
+    "category": "admissions",
+    "subcategory": "contact",
+    "question": "How can I contact international undergraduate admissions?",
+    "alternative_questions": [
+      "What is the international admissions phone number?"
+    ],
+    "answer": "For international undergraduate admissions enquiries, the published admissions contact information lists +86 756 3620439 and +86 756 3620027.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_001",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "international",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "admissions_email_address",
+    "category": "admissions",
+    "subcategory": "contact",
+    "question": "What are the admissions email and postal address?",
+    "alternative_questions": [
+      "What is the admissions email address?",
+      "Where is the admissions office?",
+      "What is the admissions postal address?"
+    ],
+    "answer": "The admissions enquiry email is admission@bnbu.edu.cn. The postal address is Admissions Office, 3rd Floor, Administration Building, 2000 Jintong Road, Tangjiawan, Xiangzhou District, Zhuhai, Guangdong, China. The postcode is 519087.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_001",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "english_orientation",
+    "category": "programmes",
+    "subcategory": "english_medium_learning",
+    "question": "How does BNBU help new students adapt to English-medium teaching?",
+    "alternative_questions": [
+      "Is there an English Enhancement Programme for new students?",
+      "What English orientation is provided?"
+    ],
+    "answer": "The university describes an English Enhancement Programme for new students after enrolment to help them prepare for English-medium study. It also describes compulsory English for Academic Purposes courses at levels one to three and elective English courses.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_003",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "english_language_centre_support",
+    "category": "facilities",
+    "subcategory": "learning_support",
+    "question": "What learning support does the English Language Centre provide?",
+    "alternative_questions": [
+      "What English Language Centre services are available?",
+      "Can students get help with academic English writing?"
+    ],
+    "answer": "The English Language Centre provides one-to-one writing support, free English self-study guidance, and extracurricular English activities. The university also describes English classes of 20 students and three hours of dedicated English teaching per week. It does not give the centre's opening hours or physical location.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_003",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "mainland_standard_tuition",
+    "category": "tuition_scholarships",
+    "subcategory": "tuition_fees",
+    "question": "What tuition fee does the mainland admissions FAQ list for ordinary programmes?",
+    "alternative_questions": [
+      "How much is tuition for ordinary programmes?",
+      "What is the annual tuition fee?",
+      "How much does tuition cost?"
+    ],
+    "answer": "The published mainland admissions information lists tuition for ordinary programmes as RMB 110,000 per academic year. This fee record does not explicitly state an applicable academic year or international-student fee policy; confirm the applicable fee with the university.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_009",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "mainland",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "mainland_music_tuition",
+    "category": "tuition_scholarships",
+    "subcategory": "tuition_fees",
+    "question": "What tuition fee does the mainland admissions FAQ list for Music Performance?",
+    "alternative_questions": [
+      "How much does Music Performance tuition cost?",
+      "What is the annual Music Performance tuition fee?"
+    ],
+    "answer": "The published mainland admissions information lists Music Performance tuition as RMB 132,000 per academic year. This fee record does not explicitly state an applicable academic year or international-student fee policy; confirm the applicable fee with the university.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_009",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "mainland",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "mainland_accommodation_fees",
+    "category": "accommodation",
+    "subcategory": "accommodation_fees",
+    "question": "What accommodation fees does the mainland admissions FAQ list?",
+    "alternative_questions": [
+      "How much does accommodation cost?",
+      "What are the annual dormitory fees?",
+      "How much are two-person three-person and four-person rooms?"
+    ],
+    "answer": "The published mainland admissions information lists accommodation charges per academic year: RMB 6,400 for a two-person room, RMB 4,000 for a three-person room, and RMB 3,500 for a four-person room. If the relevant authorities introduce new room-rate standards, those standards apply. The record does not explicitly state the applicable academic year or international-student room rates; confirm the details with the university.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_009",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "mainland",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "changing_major",
+    "category": "programmes",
+    "subcategory": "changing_major",
+    "question": "Can enrolled students apply to change their major?",
+    "alternative_questions": [
+      "How can I change my major?",
+      "When can first-year students request a major change?"
+    ],
+    "answer": "First-year students may express an intention to change their major during the second semester, following the Academic Registry's timetable. Approval follows university procedures, available teaching resources and student eligibility. Students admitted to ordinary programmes may not transfer to arts programmes, and students admitted to arts programmes may not transfer to ordinary programmes.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_010",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "major_allocation",
+    "category": "programmes",
+    "subcategory": "major_allocation",
+    "question": "How are majors allocated to students admitted to a broad programme category?",
+    "alternative_questions": [
+      "When do broad-category students choose their major?",
+      "How does major allocation work?"
+    ],
+    "answer": "Major confirmation for broad-category admissions is normally completed before the start of the second semester of the first academic year. Students submit preferences after learning about the disciplines. Faculty assessment groups select criteria from personal preference, ability, academic performance, portfolio, personal statement, group interview and teacher evaluation to determine allocation.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_011",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "mainland_degree_awards",
+    "category": "programmes",
+    "subcategory": "degree_awards",
+    "question": "What graduation and degree certificates do mainland unified-admission undergraduates receive?",
+    "alternative_questions": [
+      "What degree certificates do mainland undergraduate students receive?",
+      "Does a mainland undergraduate receive an HKBU bachelor's degree?"
+    ],
+    "answer": "Under the published mainland unified-admission arrangements, students who complete four years of study and meet the graduation and degree-award requirements receive a BNBU undergraduate graduation certificate, electronically registered with China's Ministry of Education, and a Hong Kong Baptist University bachelor's degree certificate.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_012",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "mainland",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "mainland_admissions_regions_2026",
+    "category": "admissions",
+    "subcategory": "mainland_regions",
+    "question": "Which mainland provinces and regions are covered by BNBU admissions in 2026?",
+    "alternative_questions": [
+      "Where does BNBU recruit mainland applicants in 2026?",
+      "Which provinces can apply in 2026?"
+    ],
+    "answer": "For 2026, the mainland admissions information lists 28 provinces, autonomous regions and municipalities: Inner Mongolia, Heilongjiang, Xinjiang, Sichuan, Guangxi, Anhui, Henan, Shanxi, Guizhou, Yunnan, Gansu, Shaanxi, Jiangxi, Jilin, Zhejiang, Shanghai, Shandong, Hebei, Liaoning, Tianjin, Hainan, Beijing, Fujian, Chongqing, Hunan, Hubei, Jiangsu and Guangdong. Music Performance has a separate recruitment list. Final admission batches are subject to the relevant provincial admissions authorities. This is 2026 information, not a confirmed policy for later entry years.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_005",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "mainland",
+    "applicable_year": "2026",
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "mainland_entry_requirements_2026",
+    "category": "admissions",
+    "subcategory": "mainland_entry_requirements",
+    "question": "What are the 2026 mainland entry requirements outside Guangdong?",
+    "alternative_questions": [
+      "What Gaokao results should mainland applicants outside Guangdong have in 2026?"
+    ],
+    "answer": "For mainland applicants outside Guangdong in 2026, the admissions information recommends applying with Gaokao results at or above the applicant's provincial special-type admissions control line; applicants should also consult historical admission scores and rankings. Xinjiang applicants must meet the local first-batch undergraduate control line. Ordinary-programme admission follows score priority based on submitted total-score ranking. Subject requirements depend on the relevant provincial rules. The 2026 admissions charter governs the full rules.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_006",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "mainland",
+    "applicable_year": "2026",
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "mainland_english_requirements_2026",
+    "category": "admissions",
+    "subcategory": "mainland_english_requirements",
+    "question": "What are the 2026 Gaokao language requirements for mainland applicants outside Guangdong?",
+    "alternative_questions": [
+      "What Gaokao English score is required outside Guangdong in 2026?",
+      "What are the 2026 mainland English-major language requirements?"
+    ],
+    "answer": "For the 2026 mainland rules outside Guangdong, applicants to the English major need a Gaokao English score of at least 100 out of 150. Other ordinary programmes or broad programme categories have no stated minimum English subject score in the published admissions information. Music Performance applicants need at least 80 out of 150 in English; applicants taking a non-English foreign-language subject need at least 120 out of 150. Music Performance uses the provincial unified professional examination rather than a separate university arts examination. Other admission conditions still apply.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_006",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "mainland",
+    "applicable_year": "2026",
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "guangdong_comprehensive_assessment_2026",
+    "category": "admissions",
+    "subcategory": "guangdong_comprehensive_assessment",
+    "question": "How is the 2026 Guangdong comprehensive-assessment admission score calculated?",
+    "alternative_questions": [
+      "What are the 2026 Guangdong comprehensive-assessment score weights?",
+      "How much do Gaokao and the BNBU test count in Guangdong in 2026?"
+    ],
+    "answer": "For 2026 Guangdong comprehensive-assessment admission, the composite score comprises Gaokao results at 60%, the university's entrance assessment at 30%, and upper-secondary academic proficiency results at 10%. The composite score is out of 100 and rounded to four decimal places. Candidates must meet the eligibility conditions, pass the university assessment, meet the required Gaokao control line and list BNBU in the specified comprehensive-assessment application batch. Consult the 2026 Guangdong admissions regulations for the complete conditions; these are not confirmed rules for later entry years.",
+    "source_title": "BNBU Mainland Undergraduate Admissions",
+    "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+    "source_record_id": "admissions_faq_007",
+    "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+    "source_language": "zh",
+    "applicant_group": "mainland",
+    "applicable_year": "2026",
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "undergraduate_application_routes",
+    "category": "admissions",
+    "subcategory": "application_process",
+    "question": "How can I apply for undergraduate admission?",
+    "alternative_questions": [
+      "How do I apply to BNBU?",
+      "How do I apply for undergraduate admission?",
+      "What is the undergraduate application process?",
+      "How can I submit an undergraduate application?"
+    ],
+    "answer": "Mainland Gaokao applicants: start with the [BNBU Undergraduate Admissions Policies](https://admission.bnbu.edu.cn/policy_news/admission_policy.htm). Select the admissions charter and application rules for your intended entry year and province. The [mainland undergraduate admissions information](https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm) provides additional guidance.\n\nFor Guangdong applicants, the available 2026 information describes both the ordinary Gaokao route and the Guangdong comprehensive-assessment route. Those Guangdong arrangements should not be assumed to apply to other provinces or later entry years.\n\nInternational applicants: use the separate [international application portal](https://p.bnbu.edu.cn/itraining/ido/login/index).\n\nPlease include your applicant category, province if applicable, and intended entry year for more specific guidance.",
+    "source_title": "BNBU Undergraduate Admissions Policies",
+    "source_url": "https://admission.bnbu.edu.cn/policy_news/admission_policy.htm",
+    "source_record_id": "undergraduate_policy_index_001",
+    "source_file": "knowledge_base/raw/admissions/undergraduate_policy_index.json",
+    "source_language": "zh",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-12-01",
+    "supporting_sources": [
+      {
+        "source_title": "BNBU Mainland Undergraduate Admissions",
+        "source_url": "https://admission.bnbu.edu.cn/NCEE/QandA/FAQ.htm",
+        "source_record_id": "admissions_faq_007",
+        "source_file": "knowledge_base/raw/extracted/admissions_faq.json",
+        "applicant_group": "mainland",
+        "applicable_year": "2026"
+      },
+      {
+        "source_title": "BNBU International Student",
+        "source_url": "https://admission.bnbu.edu.cn/ido/faqs.htm",
+        "source_record_id": "admissions_guide_international_004",
+        "source_file": "knowledge_base/raw/extracted/admissions_guide_international.json",
+        "applicable_year": null,
+        "applicant_group": "international"
+      }
+    ]
+  },
+  {
+    "id": "campus_facilities_overview",
+    "subcategory": "campus_overview",
+    "question": "What facilities are listed in the BNBU campus construction overview?",
+    "alternative_questions": [
+      "What campus facilities does BNBU have?",
+      "What buildings are on campus?",
+      "How many teaching buildings are there?",
+      "Does BNBU have a gymnasium?",
+      "What facilities are described for Phase I?",
+      "How many residence buildings does the construction overview describe?"
+    ],
+    "answer": "BNBU Foundation's construction overview describes Phase I as having 9 teaching buildings and 15 dormitory buildings, plus a university hall, performance centre, gymnasium, Learning Resource Centre, cultural and creative cluster, and administration building. These are descriptive English translations. The page is a construction overview, not a verified current inventory; it does not provide opening hours or booking rules. Its building count is distinct from the student hall community count in the Student Affairs Office overview.",
+    "source_title": "BNBU Foundation Campus Construction Overview",
+    "source_url": "https://foundation.bnbu.edu.cn/jzxm/xyjs.htm",
+    "source_language": "zh",
+    "content_origin": "english_translation",
+    "information_scope": "construction_overview",
+    "category": "facilities",
+    "source_file": "knowledge_base/raw/campus/campus_construction.json",
+    "source_record_id": "campus_construction_001",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "campus_phase_two_plans",
+    "subcategory": "campus_development",
+    "question": "What does the construction overview say about Phase II campus plans?",
+    "alternative_questions": [
+      "What is planned for Phase II?",
+      "What are the Phase Two campus plans?",
+      "What is the planned floor area of the second campus phase?",
+      "Is Phase II already open?",
+      "Has Phase II been completed?"
+    ],
+    "answer": "The source describes Phase II plans for science and technology and postgraduate education: approximately 400,000 square metres of floor area, divided into research, teaching and residential-college clusters. It records a groundbreaking on 23 May 2021 and a September 2025 target for full operation. That target is a historical forecast; this source does not confirm actual completion or current opening.",
+    "source_title": "BNBU Foundation Campus Construction Overview",
+    "source_url": "https://foundation.bnbu.edu.cn/jzxm/xyjs.htm",
+    "source_language": "zh",
+    "content_origin": "english_translation",
+    "information_scope": "historical_plan_not_completion_confirmation",
+    "category": "facilities",
+    "source_file": "knowledge_base/raw/campus/campus_construction.json",
+    "source_record_id": "campus_construction_001",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "campus_location",
+    "subcategory": "campus_location",
+    "question": "Where is the BNBU campus located?",
+    "alternative_questions": [
+      "What is the campus address?",
+      "Where is BNBU located?"
+    ],
+    "answer": "The construction overview gives the campus address as 2000 Jintong Road, Tangjiawan, Zhuhai, Guangdong, China, near Huitong Village.",
+    "source_title": "BNBU Foundation Campus Construction Overview",
+    "source_url": "https://foundation.bnbu.edu.cn/jzxm/xyjs.htm",
+    "source_language": "zh",
+    "content_origin": "english_translation",
+    "category": "facilities",
+    "source_file": "knowledge_base/raw/campus/campus_construction.json",
+    "source_record_id": "campus_construction_001",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "campus_map_link",
+    "subcategory": "campus_map",
+    "question": "Where can I find the official BNBU campus map?",
+    "alternative_questions": [
+      "Can you show me the campus map?",
+      "Campus map",
+      "Do you have a campus map?",
+      "Where can I see the campus layout?"
+    ],
+    "answer": "Use the official BNBU Campus Map page: https://bnbu.edu.cn/en/campus_life/Campus_Map.htm . This knowledge base stores the page link, without extracting map images or precise building locations.",
+    "source_title": "BNBU Campus Map",
+    "source_url": "https://bnbu.edu.cn/en/campus_life/Campus_Map.htm",
+    "source_language": "en",
+    "content_origin": "link_reference",
+    "category": "facilities",
+    "source_file": "knowledge_base/raw/campus/campus_map.json",
+    "source_record_id": "campus_map_001",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "campus_photos_link",
+    "subcategory": "campus_photos",
+    "question": "Where can I see official BNBU campus photos?",
+    "alternative_questions": [
+      "Can I see campus pictures?",
+      "Show me photos of BNBU",
+      "Campus photos",
+      "Where can I find campus photographs?",
+      "What does the campus look like?"
+    ],
+    "answer": "View the official BNBU Campus Photos page: https://bnbu.edu.cn/en/campus_life/campus_photos.htm .",
+    "source_title": "BNBU Campus Photos",
+    "source_url": "https://bnbu.edu.cn/en/campus_life/campus_photos.htm",
+    "source_language": "en",
+    "content_origin": "link_reference",
+    "category": "facilities",
+    "source_file": "knowledge_base/raw/campus/campus_photos.json",
+    "source_record_id": "campus_photos_001",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29"
+  },
+  {
+    "id": "student_hall_overview",
+    "category": "accommodation",
+    "subcategory": "hall_community",
+    "question": "How many student hall communities does BNBU have?",
+    "alternative_questions": [
+      "How many halls are there?",
+      "What are the BNBU student halls?",
+      "What is the student hall community?",
+      "How many halls are in Phase I and Phase II?",
+      "What is the hostel life overview?"
+    ],
+    "answer": "The Student Affairs Office overview lists 12 student halls: 8 at Phase I and 4 at Phase II. BNBU has developed these hall communities since 2011. This is a count of hall communities and should not be treated as a count of physical residence buildings.",
+    "source_title": "BNBU Student Hall Overview",
+    "source_url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hostel_life/overview.htm",
+    "source_file": "knowledge_base/raw/accommodation/accommodation_overview.json",
+    "source_record_id": "accommodation_overview_001",
+    "source_language": "en",
+    "content_origin": "official_english",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29",
+    "campus_phase": "all"
+  },
+  {
+    "id": "phase_one_hall_names",
+    "category": "accommodation",
+    "subcategory": "hall_community",
+    "question": "Which student halls are at Phase I Campus?",
+    "alternative_questions": [
+      "What are the names of the Phase I halls?",
+      "Which halls are in phase 1?",
+      "What are the phase one hall names?"
+    ],
+    "answer": "The eight Phase I halls are Scientific Education Hall, Moral Education Hall, Innovative Education Hall, Global Education Hall, Excellence Education Hall, Liberal Education Hall, Literary Education Hall and Wisdom Education Hall.",
+    "source_title": "BNBU Student Hall Overview",
+    "source_url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hostel_life/overview.htm",
+    "source_file": "knowledge_base/raw/accommodation/accommodation_overview.json",
+    "source_record_id": "accommodation_overview_001",
+    "source_language": "en",
+    "content_origin": "official_english",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29",
+    "campus_phase": "I"
+  },
+  {
+    "id": "phase_two_hall_names",
+    "category": "accommodation",
+    "subcategory": "hall_community",
+    "question": "Which student halls are at Phase II Campus?",
+    "alternative_questions": [
+      "What are the names of the Phase II halls?",
+      "Which halls are in phase 2?",
+      "What are the phase two hall names?"
+    ],
+    "answer": "The four Phase II halls are Yong Ya Education Hall, Le Ya Education Hall, Hong Ya Education Hall and Zheng Ya Education Hall.",
+    "source_title": "BNBU Student Hall Overview",
+    "source_url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hostel_life/overview.htm",
+    "source_file": "knowledge_base/raw/accommodation/accommodation_overview.json",
+    "source_record_id": "accommodation_overview_001",
+    "source_language": "en",
+    "content_origin": "official_english",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29",
+    "campus_phase": "II"
+  },
+  {
+    "id": "hall_management_support",
+    "category": "accommodation",
+    "subcategory": "residential_support",
+    "question": "Who supports residents through the Hostel Management System?",
+    "alternative_questions": [
+      "Who manages the student halls?",
+      "What is the Hostel Management System?",
+      "Who helps students adapt to hostel life?"
+    ],
+    "answer": "Residential support involves the Warden, Residence Staff Tutor, Resident Student Tutor, Hall Student Committee and Junior Residence Assistant. The system supports close communication with residents, offers guidance and help, and assists their adjustment to university life.",
+    "source_title": "BNBU Student Hall Overview",
+    "source_url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hostel_life/overview.htm",
+    "source_file": "knowledge_base/raw/accommodation/accommodation_overview.json",
+    "source_record_id": "accommodation_overview_001",
+    "source_language": "en",
+    "content_origin": "official_english",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29",
+    "campus_phase": "all"
+  },
+  {
+    "id": "phase_one_room_facilities",
+    "category": "accommodation",
+    "subcategory": "room_facilities",
+    "question": "What room types and facilities are available in Phase I accommodation?",
+    "alternative_questions": [
+      "What room types are available in Phase I?",
+      "What are the phase 1 dorm room facilities?",
+      "What is the bed size in Phase I?",
+      "Are there private bathrooms in Phase I rooms?",
+      "Do Phase I dorm rooms have air conditioning?",
+      "What are phase one accommodation rooms like?"
+    ],
+    "answer": "Phase I offers rooms for two, three or four residents. Beds measure 0.97 m by 1.92 m internally. Each room has its own bathroom with wet and dry zones, air conditioning, a desk, chair, bed and wardrobe. This page describes facilities, without guaranteeing a particular room assignment.",
+    "source_title": "BNBU Phase I Hall Facilities",
+    "source_url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hall_facilities/phase_campus_1.htm",
+    "source_file": "knowledge_base/raw/accommodation/accommodation_phase_one.json",
+    "source_record_id": "accommodation_phase_one_001",
+    "source_language": "en",
+    "content_origin": "official_english",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29",
+    "campus_phase": "I"
+  },
+  {
+    "id": "phase_two_room_facilities",
+    "category": "accommodation",
+    "subcategory": "room_facilities",
+    "question": "What room types and facilities are available in Phase II accommodation?",
+    "alternative_questions": [
+      "What room types are available in Phase II?",
+      "What are the phase 2 dorm room facilities?",
+      "What is the bed size in Phase II?",
+      "Are there private bathrooms in Phase II rooms?",
+      "Do Phase II dorm rooms have air conditioning?",
+      "What are phase two accommodation rooms like?",
+      "What is the 2+2 room type?"
+    ],
+    "answer": "The Phase II page labels its room type as \"2+2\"; the text does not explain the detailed layout. Beds measure 1 m by 2.08 m internally. Each room has its own bathroom with wet and dry zones, air conditioning, desks, chairs, beds, wardrobes and a dining table. The page does not guarantee a particular room assignment.",
+    "source_title": "BNBU Phase II Hall Facilities",
+    "source_url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hall_facilities/phase_campus_2.htm",
+    "source_file": "knowledge_base/raw/accommodation/accommodation_phase_two.json",
+    "source_record_id": "accommodation_phase_two_001",
+    "source_language": "en",
+    "content_origin": "official_english",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29",
+    "campus_phase": "II"
+  },
+  {
+    "id": "phase_one_shared_facilities",
+    "category": "accommodation",
+    "subcategory": "shared_facilities",
+    "question": "What shared facilities are available in Phase I hostels?",
+    "alternative_questions": [
+      "Are there laundry rooms in Phase I?",
+      "Are there self-study rooms in Phase I hostels?",
+      "What common rooms are available in phase 1?",
+      "What are phase one hostel communal facilities?"
+    ],
+    "answer": "Phase I hostels provide communal spaces for social activities, quiet self-study rooms, and laundry rooms for washing and drying clothes. The page gives no opening hours, booking process or laundry charges.",
+    "source_title": "BNBU Phase I Hall Facilities",
+    "source_url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hall_facilities/phase_campus_1.htm",
+    "source_file": "knowledge_base/raw/accommodation/accommodation_phase_one.json",
+    "source_record_id": "accommodation_phase_one_001",
+    "source_language": "en",
+    "content_origin": "official_english",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29",
+    "campus_phase": "I"
+  },
+  {
+    "id": "phase_two_shared_facilities",
+    "category": "accommodation",
+    "subcategory": "shared_facilities",
+    "question": "What shared facilities are available in Phase II hostels?",
+    "alternative_questions": [
+      "Are there laundry rooms in Phase II?",
+      "Are there self-study rooms in Phase II hostels?",
+      "What common rooms are available in phase 2?",
+      "What are phase two hostel communal facilities?"
+    ],
+    "answer": "Phase II hostels provide communal spaces for social activities, quiet self-study rooms, laundry rooms, separate study rooms for discussion and collaboration, and outdoor gazebos. The page gives no opening hours, booking process or laundry charges.",
+    "source_title": "BNBU Phase II Hall Facilities",
+    "source_url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hall_facilities/phase_campus_2.htm",
+    "source_file": "knowledge_base/raw/accommodation/accommodation_phase_two.json",
+    "source_record_id": "accommodation_phase_two_001",
+    "source_language": "en",
+    "content_origin": "official_english",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29",
+    "campus_phase": "II"
+  },
+  {
+    "id": "accommodation_phase_comparison",
+    "category": "accommodation",
+    "subcategory": "room_comparison",
+    "question": "How do Phase I and Phase II accommodation differ?",
+    "alternative_questions": [
+      "Compare phase 1 and phase 2 dormitories",
+      "What is the difference between Phase I and Phase II rooms?",
+      "Compare phase one and phase two accommodation"
+    ],
+    "answer": "Phase I lists two-, three- and four-person rooms with beds measuring 0.97 m by 1.92 m internally. Phase II lists a \"2+2\" type with 1 m by 2.08 m beds and additionally lists dining tables in rooms. Both list bathrooms, air conditioning, study furniture and wardrobes, plus shared social, self-study and laundry spaces. Phase II also lists discussion study rooms and outdoor gazebos. These facility descriptions do not establish room allocation or fee rules.",
+    "source_title": "BNBU Phase I Hall Facilities",
+    "source_url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hall_facilities/phase_campus_1.htm",
+    "source_file": "knowledge_base/raw/accommodation/accommodation_phase_one.json",
+    "source_record_id": "accommodation_phase_one_001",
+    "source_language": "en",
+    "content_origin": "official_english",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "collected_at": "2026-11-29",
+    "campus_phase": "all",
+    "supporting_sources": [
+      {
+        "source_title": "BNBU Phase II Hall Facilities",
+        "source_url": "https://sao.bnbu.edu.cn/en/campus/hostel_life/hall_facilities/phase_campus_2.htm",
+        "source_file": "knowledge_base/raw/accommodation/accommodation_phase_two.json",
+        "source_record_id": "accommodation_phase_two_001",
+        "applicant_group": "all",
+        "applicable_year": null
+      }
+    ]
+  },
+  {
+    "id": "undergraduate_programmes_overview",
+    "category": "programmes",
+    "subcategory": "programme_catalogue",
+    "question": "What undergraduate programmes does BNBU offer?",
+    "alternative_questions": [
+      "What majors can I study at BNBU?",
+      "List all undergraduate programmes",
+      "How many programmes does BNBU offer?",
+      "Are all programmes taught in English?",
+      "What is the language of instruction for undergraduate programmes?"
+    ],
+    "answer": "BNBU offers 32 programmes under the Faculty of Business and Management, the School of Culture and Creativity, the Faculty of Humanities and Social Sciences and the Faculty of Science and Technology.\n\nAll programmes are taught in English.\n\n### [Faculty of Business and Management](https://fbm.bnbu.edu.cn/en/)\n\n- Accounting Programme\n- Applied Economics Programme\n- e-Business Management and Information Systems Programme\n- Entrepreneurship and Innovation Programme\n- Finance Programme\n- Management of Human Resources Programme\n- Marketing Management Programme\n- Business Analytics Programme\n- Digital Media Management Programme\n\n### [School of Culture and Creativity](https://scc.bnbu.edu.cn/en/)\n\n- Animation and Interactive Media Programme\n- Cinema and Television Programme\n- Culture, Creativity and Management Programme\n- Media Arts and Design Programme\n- Music Performance Programme\n- Game Design Programme\n\n### [Faculty of Humanities and Social Sciences](https://fhss.bnbu.edu.cn/en/)\n\n- Chinese Culture and Global Communication Programme\n- English Language and Literature Studies Programme\n- Globalisation and Development Programme\n- Media and Communication Studies Programme\n- Public Relations and Advertising Programme\n- Digital Social Science Programme\n- Digital Intercultural Studies Programme\n- Transdisciplinary Digital Humanities Programme\n\n### [Faculty of Science and Technology](https://fst.bnbu.edu.cn/en/)\n\n- Applied Mathematics Programme\n- Applied Psychology Programme\n- Artificial Intelligence Programme\n- Computer Science and Technology Programme\n- Data Science Programme\n- Environmental Science Programme\n- Financial Mathematics Programme\n- Food Science and Technology Programme\n- Statistics Programme\n\nAcademic Registry prepares a handbook for students every year, including detailed information on programmes and courses. Visit the [Academic Registry Programme Handbook page](https://ar.bnbu.edu.cn/current_students/student_handbook/programme_handbook.htm) for further information.",
+    "source_title": "BNBU Programmes and Courses",
+    "source_url": "https://admission.bnbu.edu.cn/ido/programmes_courses.htm",
+    "source_file": "knowledge_base/raw/programmes/programmes_admissions.json",
+    "source_record_id": "programmes_admissions_001",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "source_language": "en",
+    "content_origin": "official_english",
+    "collected_at": "2026-11-29",
+    "supporting_sources": [
+      {
+        "source_title": "BNBU Academic Registry Programme Handbook",
+        "source_url": "https://ar.bnbu.edu.cn/current_students/student_handbook/programme_handbook.htm",
+        "source_file": "knowledge_base/raw/programmes/programme_handbook.json",
+        "source_record_id": "programme_handbook_001",
+        "applicant_group": "all",
+        "applicable_year": null
+      }
+    ],
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "programmes_fbm",
+    "category": "programmes",
+    "subcategory": "faculty_programmes",
+    "question": "Which undergraduate programmes are listed under the Faculty of Business and Management?",
+    "alternative_questions": [
+      "What programmes are in FBM?",
+      "Which majors are under Faculty of Business and Management?",
+      "Does BNBU offer Accounting?",
+      "Which faculty or school offers Accounting?",
+      "Does BNBU offer Applied Economics?",
+      "Which faculty or school offers Applied Economics?",
+      "Does BNBU offer e-Business Management and Information Systems?",
+      "Which faculty or school offers e-Business Management and Information Systems?",
+      "Does BNBU offer Entrepreneurship and Innovation?",
+      "Which faculty or school offers Entrepreneurship and Innovation?",
+      "Does BNBU offer Finance?",
+      "Which faculty or school offers Finance?",
+      "Does BNBU offer Management of Human Resources?",
+      "Which faculty or school offers Management of Human Resources?",
+      "Does BNBU offer Marketing Management?",
+      "Which faculty or school offers Marketing Management?",
+      "Does BNBU offer Business Analytics?",
+      "Which faculty or school offers Business Analytics?",
+      "Does BNBU offer Digital Media Management?",
+      "Which faculty or school offers Digital Media Management?"
+    ],
+    "answer": "### [Faculty of Business and Management](https://fbm.bnbu.edu.cn/en/)\n\n- Accounting Programme\n- Applied Economics Programme\n- e-Business Management and Information Systems Programme\n- Entrepreneurship and Innovation Programme\n- Finance Programme\n- Management of Human Resources Programme\n- Marketing Management Programme\n- Business Analytics Programme\n- Digital Media Management Programme",
+    "source_title": "BNBU Programmes and Courses",
+    "source_url": "https://admission.bnbu.edu.cn/ido/programmes_courses.htm",
+    "source_file": "knowledge_base/raw/programmes/programmes_admissions.json",
+    "source_record_id": "programmes_admissions_001",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "source_language": "en",
+    "content_origin": "official_english",
+    "collected_at": "2026-11-29",
+    "faculty_or_school": "Faculty of Business and Management",
+    "listed_programmes": [
+      "Accounting",
+      "Applied Economics",
+      "e-Business Management and Information Systems",
+      "Entrepreneurship and Innovation",
+      "Finance",
+      "Management of Human Resources",
+      "Marketing Management",
+      "Business Analytics",
+      "Digital Media Management"
+    ],
+    "supporting_sources": [
+      {
+        "source_title": "Faculty of Business and Management",
+        "source_url": "https://fbm.bnbu.edu.cn/en/",
+        "source_file": "knowledge_base/raw/programmes/programmes_fbm.json",
+        "source_record_id": "programmes_fbm_001",
+        "applicant_group": "all",
+        "applicable_year": null
+      }
+    ]
+  },
+  {
+    "id": "programmes_scc",
+    "category": "programmes",
+    "subcategory": "faculty_programmes",
+    "question": "Which undergraduate programmes are listed under the School of Culture and Creativity?",
+    "alternative_questions": [
+      "What programmes are in SCC?",
+      "Which majors are under School of Culture and Creativity?",
+      "Does BNBU offer Animation and Interactive Media?",
+      "Which faculty or school offers Animation and Interactive Media?",
+      "Does BNBU offer Cinema and Television?",
+      "Which faculty or school offers Cinema and Television?",
+      "Does BNBU offer Culture, Creativity and Management?",
+      "Which faculty or school offers Culture, Creativity and Management?",
+      "Does BNBU offer Media Arts and Design?",
+      "Which faculty or school offers Media Arts and Design?",
+      "Does BNBU offer Music Performance?",
+      "Which faculty or school offers Music Performance?",
+      "Does BNBU offer Game Design?",
+      "Which faculty or school offers Game Design?",
+      "Does BNBU offer Tourism, Hospitality and Event Management?",
+      "Which faculty or school offers Tourism, Hospitality and Event Management?"
+    ],
+    "answer": "### [School of Culture and Creativity](https://scc.bnbu.edu.cn/en/)\n\n- Animation and Interactive Media Programme\n- Cinema and Television Programme\n- Culture, Creativity and Management Programme\n- Media Arts and Design Programme\n- Music Performance Programme\n- Game Design Programme\n\nThe faculty/school website also lists Tourism, Hospitality and Event Management. For admission-year availability and requirements, consult the faculty/school website and the relevant programme handbook.",
+    "source_title": "BNBU Programmes and Courses",
+    "source_url": "https://admission.bnbu.edu.cn/ido/programmes_courses.htm",
+    "source_file": "knowledge_base/raw/programmes/programmes_admissions.json",
+    "source_record_id": "programmes_admissions_001",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "source_language": "en",
+    "content_origin": "official_english",
+    "collected_at": "2026-11-29",
+    "faculty_or_school": "School of Culture and Creativity",
+    "listed_programmes": [
+      "Animation and Interactive Media",
+      "Cinema and Television",
+      "Culture, Creativity and Management",
+      "Media Arts and Design",
+      "Music Performance",
+      "Game Design"
+    ],
+    "supporting_sources": [
+      {
+        "source_title": "School of Culture and Creativity",
+        "source_url": "https://scc.bnbu.edu.cn/en/",
+        "source_file": "knowledge_base/raw/programmes/programmes_scc.json",
+        "source_record_id": "programmes_scc_001",
+        "applicant_group": "all",
+        "applicable_year": null
+      }
+    ]
+  },
+  {
+    "id": "programmes_fhss",
+    "category": "programmes",
+    "subcategory": "faculty_programmes",
+    "question": "Which undergraduate programmes are listed under the Faculty of Humanities and Social Sciences?",
+    "alternative_questions": [
+      "What programmes are in FHSS?",
+      "Which majors are under Faculty of Humanities and Social Sciences?",
+      "Does BNBU offer Chinese Culture and Global Communication?",
+      "Which faculty or school offers Chinese Culture and Global Communication?",
+      "Does BNBU offer English Language and Literature Studies?",
+      "Which faculty or school offers English Language and Literature Studies?",
+      "Does BNBU offer Globalisation and Development?",
+      "Which faculty or school offers Globalisation and Development?",
+      "Does BNBU offer Media and Communication Studies?",
+      "Which faculty or school offers Media and Communication Studies?",
+      "Does BNBU offer Public Relations and Advertising?",
+      "Which faculty or school offers Public Relations and Advertising?",
+      "Does BNBU offer Digital Social Science?",
+      "Which faculty or school offers Digital Social Science?",
+      "Does BNBU offer Digital Intercultural Studies?",
+      "Which faculty or school offers Digital Intercultural Studies?",
+      "Does BNBU offer Transdisciplinary Digital Humanities?",
+      "Which faculty or school offers Transdisciplinary Digital Humanities?",
+      "Does BNBU offer Applied Translation Studies?",
+      "Which faculty or school offers Applied Translation Studies?",
+      "Does BNBU offer Globalization and Development?"
+    ],
+    "answer": "### [Faculty of Humanities and Social Sciences](https://fhss.bnbu.edu.cn/en/)\n\n- Chinese Culture and Global Communication Programme\n- English Language and Literature Studies Programme\n- Globalisation and Development Programme\n- Media and Communication Studies Programme\n- Public Relations and Advertising Programme\n- Digital Social Science Programme\n- Digital Intercultural Studies Programme\n- Transdisciplinary Digital Humanities Programme\n\nThe faculty/school website also lists Applied Translation Studies. For admission-year availability and requirements, consult the faculty/school website and the relevant programme handbook.",
+    "source_title": "BNBU Programmes and Courses",
+    "source_url": "https://admission.bnbu.edu.cn/ido/programmes_courses.htm",
+    "source_file": "knowledge_base/raw/programmes/programmes_admissions.json",
+    "source_record_id": "programmes_admissions_001",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "source_language": "en",
+    "content_origin": "official_english",
+    "collected_at": "2026-11-29",
+    "faculty_or_school": "Faculty of Humanities and Social Sciences",
+    "listed_programmes": [
+      "Chinese Culture and Global Communication",
+      "English Language and Literature Studies",
+      "Globalisation and Development",
+      "Media and Communication Studies",
+      "Public Relations and Advertising",
+      "Digital Social Science",
+      "Digital Intercultural Studies",
+      "Transdisciplinary Digital Humanities"
+    ],
+    "supporting_sources": [
+      {
+        "source_title": "Faculty of Humanities and Social Sciences",
+        "source_url": "https://fhss.bnbu.edu.cn/en/",
+        "source_file": "knowledge_base/raw/programmes/programmes_fhss.json",
+        "source_record_id": "programmes_fhss_001",
+        "applicant_group": "all",
+        "applicable_year": null
+      }
+    ]
+  },
+  {
+    "id": "programmes_fst",
+    "category": "programmes",
+    "subcategory": "faculty_programmes",
+    "question": "Which undergraduate programmes are listed under the Faculty of Science and Technology?",
+    "alternative_questions": [
+      "What programmes are in FST?",
+      "Which majors are under Faculty of Science and Technology?",
+      "Does BNBU offer Applied Mathematics?",
+      "Which faculty or school offers Applied Mathematics?",
+      "Does BNBU offer Applied Psychology?",
+      "Which faculty or school offers Applied Psychology?",
+      "Does BNBU offer Artificial Intelligence?",
+      "Which faculty or school offers Artificial Intelligence?",
+      "Does BNBU offer Computer Science and Technology?",
+      "Which faculty or school offers Computer Science and Technology?",
+      "Does BNBU offer Data Science?",
+      "Which faculty or school offers Data Science?",
+      "Does BNBU offer Environmental Science?",
+      "Which faculty or school offers Environmental Science?",
+      "Does BNBU offer Financial Mathematics?",
+      "Which faculty or school offers Financial Mathematics?",
+      "Does BNBU offer Food Science and Technology?",
+      "Which faculty or school offers Food Science and Technology?",
+      "Does BNBU offer Statistics?",
+      "Which faculty or school offers Statistics?"
+    ],
+    "answer": "### [Faculty of Science and Technology](https://fst.bnbu.edu.cn/en/)\n\n- Applied Mathematics Programme\n- Applied Psychology Programme\n- Artificial Intelligence Programme\n- Computer Science and Technology Programme\n- Data Science Programme\n- Environmental Science Programme\n- Financial Mathematics Programme\n- Food Science and Technology Programme\n- Statistics Programme",
+    "source_title": "BNBU Programmes and Courses",
+    "source_url": "https://admission.bnbu.edu.cn/ido/programmes_courses.htm",
+    "source_file": "knowledge_base/raw/programmes/programmes_admissions.json",
+    "source_record_id": "programmes_admissions_001",
+    "applicant_group": "all",
+    "applicable_year": null,
+    "source_language": "en",
+    "content_origin": "official_english",
+    "collected_at": "2026-11-29",
+    "faculty_or_school": "Faculty of Science and Technology",
+    "listed_programmes": [
+      "Applied Mathematics",
+      "Applied Psychology",
+      "Artificial Intelligence",
+      "Computer Science and Technology",
+      "Data Science",
+      "Environmental Science",
+      "Financial Mathematics",
+      "Food Science and Technology",
+      "Statistics"
+    ],
+    "supporting_sources": [
+      {
+        "source_title": "Faculty of Science and Technology",
+        "source_url": "https://fst.bnbu.edu.cn/en/",
+        "source_file": "knowledge_base/raw/programmes/programmes_fst.json",
+        "source_record_id": "programmes_fst_001",
+        "applicant_group": "all",
+        "applicable_year": null
+      }
+    ]
+  },
+  {
+    "id": "undergraduate_handbook_2026_link",
+    "category": "programmes",
+    "subcategory": "programme_handbook",
+    "question": "Where can I find the Undergraduate Handbook 2026-2027 for 2026 admission?",
+    "alternative_questions": [
+      "Where is the 2026 undergraduate handbook?",
+      "Undergraduate Handbook 2026-2027",
+      "Can you give me the handbook link for 2026 admission?",
+      "Where can I find the 2026 programme handbook?"
+    ],
+    "answer": "The Undergraduate Handbook 2026-2027 (for 2026 Admission) is available at: https://ar.bnbu.edu.cn/info/1020/4237.htm . This edition is for students admitted in 2026. Please consult the linked page for details; handbook contents have not been extracted into this knowledge base.",
+    "source_title": "Undergraduate Handbook 2026-2027 (for 2026 Admission)",
+    "source_url": "https://ar.bnbu.edu.cn/info/1020/4237.htm",
+    "source_file": "knowledge_base/raw/programmes/undergraduate_handbook_2026.json",
+    "source_record_id": "undergraduate_handbook_2026_001",
+    "applicant_group": "all",
+    "applicable_year": "2026",
+    "academic_year": "2026-2027",
+    "source_language": "en",
+    "content_origin": "link_reference",
+    "collected_at": "2026-11-29"
+  }
+]

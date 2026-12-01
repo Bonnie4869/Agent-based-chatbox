@@ -1,0 +1,24 @@
+{
+  "extracted_at": "2026-11-29T01:23:13+08:00",
+  "successful_pages": 2,
+  "failed_pages": 0,
+  "record_count": 30,
+  "pages": [
+    {
+      "id": "admissions_faq",
+      "status": "ok",
+      "output": "D:\\UIC\\CDS\\Y4S1\\eTech\\group\\Agent-based-QA-financial-report-system-master\\Agent-based-QA-financial-report-system-master\\knowledge_base\\raw\\extracted\\admissions_faq.json",
+      "record_count": 13
+    },
+    {
+      "id": "admissions_other_questions",
+      "status": "disabled"
+    },
+    {
+      "id": "admissions_guide_international",
+      "status": "ok",
+      "output": "D:\\UIC\\CDS\\Y4S1\\eTech\\group\\Agent-based-QA-financial-report-system-master\\Agent-based-QA-financial-report-system-master\\knowledge_base\\raw\\extracted\\admissions_guide_international.json",
+      "record_count": 17
+    }
+  ]
+}
