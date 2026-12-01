@@ -95,9 +95,5 @@ npm run build
 
 测试使用临时目录和合成数据，不向正式知识库写入内容，不访问外部模型。
 
-## 旧项目
 
-旧股票、公告、PDF、财表代码和数据已归档到 `old/`，并保留各自的相对目录结构。旧财务入口是 `old/legacy_financial_main.py`，旧 Python 依赖是 `old/requirements-legacy.txt`。旧聊天页面、控制台页面及 WebSocket 辅助代码也在 `old/` 中，不接入当前应用。详情见 `old/README.md`。
-
-当前使用根目录 `requirements.txt` 安装 BNBU 依赖，`main.py` 是新的 BNBU 命令行入口。`.venv/`、前端依赖和构建目录属于当前开发环境，继续保留。
 
