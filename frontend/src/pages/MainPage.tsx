@@ -93,7 +93,7 @@ export default function MainPage() {
       </header>
       <aside className="topic-panel">
         <div className="topic-navigation">
-        <p className="section-label"><span>Browse topics</span></p>
+        <p className="section-label"><span>What would you like to know?</span></p>
         <nav aria-label="Common questions by topic">
           {TOPICS.map(topic => <section className="topic-group" key={topic.id} aria-labelledby={`topic-${topic.id}`}>
             <h2 className="topic-heading" id={`topic-${topic.id}`}>
