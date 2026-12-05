@@ -68,7 +68,11 @@ def normalize_query(text, vocabulary=()):
     No hand-written misspelling-to-correction pairs are used.
     """
     known = set(vocabulary) | STOPWORDS | set(ALIASES) | set(ALIASES.values())
-    candidates = [word for word in known if 5 <= len(word) <= 40 and word not in STOPWORDS]
+    # Scope words are ignored for lexical scoring, but must remain spelling
+    # candidates for question planning and applicant-group filtering.
+    scope_words = {'undergraduate', 'international', 'mainland', 'domestic', 'applicant', 'applicants'}
+    candidates = [word for word in known if 5 <= len(word) <= 40
+                  and (word not in STOPWORDS or word in scope_words)]
 
     def canonical(word):
         word = ALIASES.get(word, word)

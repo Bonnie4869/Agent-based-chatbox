@@ -30,19 +30,19 @@
 .sidebar-note p { color: var(--tech-muted); font-size: 11px; line-height: 1.8; max-width: 145px; margin-top: 12px; }
 .chat-panel { display: flex; flex-direction: column; min-width: 0; min-height: 0; position: relative; isolation: isolate; padding: 0 clamp(32px, 6vw, 112px); }
 .page-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--tech-line); flex-shrink: 0; min-height: 0; padding: 33px 0 0; border: 0; background: transparent; }
-.page-header h1 { line-height: 1.8; font-size: 13px; font-weight: 500; }
+.page-header h1 { line-height: 1.8; font-size: 18px; font-weight: 600; }
 .page-header > span { white-space: nowrap; color: #a1aab8; font-size: 8px; letter-spacing: 1.5px; }
 .kb-status { display: flex; align-items: center; flex-shrink: 0; gap: 8px; color: var(--tech-muted); line-height: 1.7; padding: 10px 0 0; font-size: 10px; }
 .status-dot { border-radius: 50%; background: #019483; flex-shrink: 0; width: 5px; height: 5px; }
 .status-error { color: #a34332; }
 .status-error .status-dot { background: #a34332; }
 .conversation { flex: 1; min-height: 0; min-width: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; margin-top: 22px; padding: 0 6px 28px 0; scrollbar-width: thin; scrollbar-color: #ccd7e7 transparent; }
-.welcome { position: relative; padding-top: 18px; padding: clamp(25px, 5vh, 68px) 0 0; max-width: 1080px; margin: 0 auto; }
+.welcome { position: relative; container-type: inline-size; padding: clamp(32px, 5vh, 68px) 0 0; max-width: 1080px; margin: 0 auto; }
 .welcome-content { position: relative; }
 .welcome-label { display: flex; gap: 16px; align-items: center; margin: 0 0 29px; color: #7d8b9e; font-size: 9px; letter-spacing: 2px; }
-.welcome h2 { position: relative; width: fit-content; margin: 0 0 25px; padding: 0 15px 8px; font-size: clamp(42px, 4.7vw, 78px); line-height: 1.3; letter-spacing: -2px; font-weight: 300; }
-.welcome h2 em { color: var(--tech-blue); margin-left: clamp(18px, 4vw, 70px); font-style: normal; }
-.welcome-description { color: var(--tech-muted); padding-left: 15px; max-width: 480px; font-size: 13px; line-height: 1.95; }
+.welcome h2 { position: relative; display: flex; flex-direction: column; gap: 18px; width: 100%; max-width: 100%; margin: 0 0 48px; padding: 14px 32px 22px; font-size: clamp(28px, 6cqw, 72px); line-height: 1.3; letter-spacing: -1.5px; font-weight: 300; }
+.welcome h2 em { color: var(--tech-blue); margin-left: 18%; font-style: normal; }
+.welcome-description { color: var(--tech-muted); padding-left: 0; max-width: 100%; font-size: 14px; line-height: 2; }
 .suggestions { display: grid; grid-template-columns: 1fr 1fr; gap: 0 26px; margin-top: 0; }
 .suggestions button { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; color: var(--tech-ink); text-align: left; line-height: 1.7; gap: 10px; padding: 18px 2px 20px; border: 0; border-top: 1px solid #d8e1ed; border-radius: 0; background: transparent; font-size: 13px; }
 .suggestions button:hover { border-color: var(--tech-blue); color: var(--tech-blue); background: #eaf1ff60; }
@@ -103,10 +103,12 @@
 .edge-decoration > span { color: #e6ebf3; font-size: 49px; font-weight: 750; letter-spacing: 4px; line-height: 1.1; }
 .edge-decoration small { color: #bdcbe0; font-size: 8px; letter-spacing: 2px; }
 .welcome-label > span { color: var(--tech-blue); letter-spacing: 1px; }
-.welcome h2::before, .welcome h2::after { position: absolute; font-size: 29px; font-weight: 300; line-height: 1; }
-.welcome h2::before { content: '「'; left: -12px; top: -6px; color: #59a5dc; }
-.welcome h2::after { content: '」'; right: -7px; bottom: 0; color: #d594d0; }
-.welcome h2 > span, .welcome h2 em { display: block; width: fit-content; max-width: 100%; color: #579fe0; background: linear-gradient(105deg, #4b9ce0 4%, #9d95d4 48%, #d88bca 69%, #529ee1 98%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.welcome h2 > span, .welcome h2 em { position: relative; display: block; width: fit-content; max-width: 100%; color: #579fe0; background: linear-gradient(105deg, #4b9ce0 4%, #9d95d4 48%, #d88bca 69%, #529ee1 98%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.welcome h2 em { max-width: 82%; }
+/* Attach each corner to its own line, with room outside the text. */
+.welcome h2 > span::before, .welcome h2 em::after { content: ''; position: absolute; width: 8px; height: 20px; pointer-events: none; }
+.welcome h2 > span::before { left: -26px; top: -8px; border-left: 2px solid #59a5dc; border-top: 2px solid #59a5dc; }
+.welcome h2 em::after { right: -26px; bottom: -10px; border-right: 2px solid #d594d0; border-bottom: 2px solid #d594d0; }
 .suggestions-heading { display: flex; align-items: baseline; gap: 16px; margin-top: 40px; margin-bottom: 14px; }
 .suggestions-heading h3 { font-size: 16px; font-weight: 600; }
 .suggestions-heading > span { color: #a3acba; font-size: 8px; letter-spacing: 1.2px; }
@@ -130,7 +132,8 @@
   .edge-decoration { right: 5px; }
   .edge-decoration > span { font-size: 28px; }
   .edge-decoration small { display: none; }
-  .welcome h2 { font-size: clamp(35px, 4.7vw, 48px); letter-spacing: -1.4px; }
+  .welcome h2 { letter-spacing: -1px; }
+  .welcome h2 em { margin-left: 8%; max-width: 92%; }
   .suggestions-heading { flex-wrap: wrap; gap: 5px 12px; }
 }
 @media (max-width: 720px) {
@@ -140,8 +143,8 @@
   .topic-button > span { font-size: 12px; }
   .chat-panel { padding: 0 22px; }
   .edge-decoration { display: none; }
-  .welcome h2 { font-size: 35px; }
-  .welcome h2 em { margin-left: 0; }
+  .welcome h2 { gap: 12px; padding-inline: 26px; }
+  .welcome h2 em { margin-left: 0; max-width: 100%; }
   .welcome-description { padding-left: 0; font-size: 12px; }
   .welcome-label { letter-spacing: 1px; gap: 8px; font-size: 8px; }
   .suggestions { grid-template-columns: 1fr; }
@@ -171,10 +174,10 @@
   .conversation { flex: 1; overflow-y: auto; scrollbar-gutter: stable; margin-top: 18px; padding: 0 2px 24px 0; }
   .welcome { padding-top: 22px; }
   .welcome-label { margin-bottom: 24px; }
-  .welcome h2 { font-size: clamp(32px, 8.4vw, 44px); padding-left: 8px; margin-bottom: 20px; }
-  .welcome h2 em { margin-left: 12px; }
-  .welcome h2::before { left: -10px; }
-  .welcome h2::after { right: -3px; }
+  .welcome h2 { font-size: clamp(26px, 7.6cqw, 36px); padding-inline: 24px; margin-bottom: 32px; }
+  .welcome h2 em { margin-left: 0; }
+  .welcome h2 > span::before { left: -22px; }
+  .welcome h2 em::after { right: -22px; }
   .welcome-description { font-size: 12px; }
   .suggestions-heading { margin-top: 30px; }
   .suggestions-heading h3 { font-size: 14px; }
@@ -198,9 +201,9 @@
   .sidebar-note strong { font-size: 18px; }
   .sidebar-index { margin-bottom: 10px; }
   .page-header { padding-top: 24px; }
-  .welcome { padding-top: 10px; }
+  .welcome { padding-top: 24px; }
   .welcome-label { margin-bottom: 16px; }
-  .welcome h2 { font-size: clamp(36px, 3.5vw, 48px); line-height: 1.18; margin-bottom: 16px; }
+  .welcome h2 { font-size: clamp(28px, 5.6cqw, 48px); line-height: 1.25; gap: 12px; margin-bottom: 30px; }
   .welcome-description { font-size: 12px; line-height: 1.8; }
   .suggestions-heading { margin-top: 22px; margin-bottom: 10px; }
   .suggestions button { padding-top: 10px; padding-bottom: 12px; gap: 4px; }

@@ -24,12 +24,28 @@ class Source(BaseModel):
     document_id: Optional[str] = None
     section: Optional[str] = None
 
+AnswerStatus = Literal['answered', 'partial', 'insufficient_evidence']
+
+
+class AnswerPart(BaseModel):
+    topic: str
+    title: str
+    question: str
+    phase: Optional[str] = None
+    dimension: Optional[str] = None
+    status: AnswerStatus
+    answer: str
+    sources: list[str] = Field(default_factory=list)
+
+
 class ChatResponse(BaseModel):
     response: str
     success: bool = True
     sources: list[Source] = Field(default_factory=list)
     matched: bool = False
-    answer_mode: Literal["faq", "document", "generated", "fallback"] = "fallback"
+    answer_mode: Literal["faq", "document", "generated", "fallback", "composite"] = "fallback"
+    answer_status: AnswerStatus = 'insufficient_evidence'
+    parts: list[AnswerPart] = Field(default_factory=list)
     retrieval: dict[str, int] = Field(default_factory=dict)
     error: Optional[str] = None
 

@@ -12,13 +12,26 @@ export interface Source {
   section?: string | null;
   document_id?: string | null;
 }
+export type AnswerStatus = 'answered' | 'partial' | 'insufficient_evidence';
+export interface AnswerPart {
+  topic: string;
+  title: string;
+  question: string;
+  phase?: string | null;
+  dimension?: string | null;
+  status: AnswerStatus;
+  answer: string;
+  sources: string[];
+}
 export interface ChatResponse {
   response: string;
   success: boolean;
   error?: string;
   sources: Source[];
   matched: boolean;
-  answer_mode: 'faq' | 'document' | 'generated' | 'fallback';
+  answer_mode: 'faq' | 'document' | 'generated' | 'fallback' | 'composite';
+  answer_status: AnswerStatus;
+  parts: AnswerPart[];
   retrieval?: { faq_count: number; document_chunk_count: number };
 }
 export interface KnowledgeOverview {

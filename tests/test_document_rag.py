@@ -36,7 +36,7 @@ class DocumentRAGTests(unittest.TestCase):
         self.assertTrue(all(chunk['language'] == 'en' for chunk in index['chunks']))
         with patch.dict(os.environ, {'BNBU_GENERATE_ANSWERS': 'true'}):
             with patch.object(self.service, '_generate', return_value='Supported English answer.') as generate:
-                self.service.process_user_input('What tuition fees and scholarships are available?')
+                self.service.process_user_input('What scholarships are available?')
         self.assertNotRegex(json.dumps(generate.call_args.args[1], ensure_ascii=False), r'[\u3400-\u9fff]')
         # Raw originals still retain their Chinese text for checking the translation.
         raw = INDEX_PATH.parents[1] / index['documents'][0]['source_file']
@@ -106,18 +106,17 @@ class DocumentRAGTests(unittest.TestCase):
             self.assertEqual(self.store.search(query), [], query)
         self.assertEqual(self.store.search('What National Scholarship can international students apply for?'), [])
 
-    def test_mixed_evidence_reaches_one_generation_call(self):
+    def test_compound_evidence_is_available_without_generation(self):
         with patch.dict(os.environ, {'BNBU_GENERATE_ANSWERS': 'true'}):
             with patch.object(self.service, '_generate', return_value='A supported English explanation.') as generate:
                 result = self.service.process_user_input('What tuition fees and scholarships are available?')
-        self.assertEqual(result['answer_mode'], 'generated')
+        self.assertEqual(result['answer_mode'], 'composite')
         self.assertGreater(result['retrieval']['faq_count'], 0)
         self.assertGreater(result['retrieval']['document_chunk_count'], 0)
-        generate.assert_called_once()
-        evidence = generate.call_args.args[1]
-        self.assertEqual({e['evidence_type'] for e in evidence}, {'faq', 'document'})
-        self.assertTrue(all('search_terms' not in e for e in evidence))
-        self.assertTrue(all(e['source_url'] for e in evidence))
+        generate.assert_not_called()
+        self.assertEqual({e['evidence_type'] for e in result['sources']}, {'faq', 'document'})
+        self.assertTrue(all('search_terms' not in e for e in result['sources']))
+        self.assertTrue(all(e['source_url'] for e in result['sources']))
 
     def test_document_only_failure_does_not_return_chinese_as_english_answer(self):
         with patch.dict(os.environ, {'BNBU_GENERATE_ANSWERS': 'true'}):
@@ -171,11 +170,12 @@ class DocumentRAGTests(unittest.TestCase):
         with patch.dict(os.environ, {'BNBU_GENERATE_ANSWERS': 'true'}):
             with patch.object(self.service, '_generate', side_effect=TimeoutError):
                 result = self.service.process_user_input('What tuition fees and scholarships are available?')
-        self.assertEqual(result['answer_mode'], 'faq')
+        self.assertEqual(result['answer_mode'], 'composite')
         self.assertGreater(result['retrieval']['faq_count'], 0)
         self.assertGreater(result['retrieval']['document_chunk_count'], 0)
         self.assertIn('110,000', result['response'])
-        for hit in self.store.search('What tuition fees and scholarships are available?'):
+        scholarship_question = next(p['question'] for p in result['parts'] if p['topic'] == 'scholarships')
+        for hit in self.store.search(scholarship_question):
             self.assertIn(hit['entry']['answer'], result['response'])
 
     def test_stale_index_is_rejected(self):

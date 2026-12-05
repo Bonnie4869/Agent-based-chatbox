@@ -11,17 +11,17 @@ const TOPICS = [
     questions: ['How much is tuition for ordinary programmes?'] },
   { id: 'programmes', label: 'Programmes', caption: 'Find your field of study', prompt: 'What undergraduate programmes does BNBU offer?',
     questions: ['Where is the 2026 undergraduate handbook?'] },
-  { id: 'accommodation', label: 'Accommodation', caption: 'Rooms & student living', prompt: 'How do Phase I and Phase II accommodation differ?',
+  { id: 'accommodation', label: 'Accommodation', caption: 'Rooms & accommodation', prompt: 'How do Phase I and Phase II accommodation differ?',
     questions: ['What room types are available in Phase I?'] },
-  { id: 'facilities', label: 'Campus facilities', caption: 'Explore your surroundings', prompt: 'Where can I find the official BNBU campus map?',
+  { id: 'facilities', label: 'Campus facilities', caption: 'Campus maps & facilities', prompt: 'Where can I find the official BNBU campus map?',
     questions: ['Where can I see official BNBU campus photos?'] },
 ];
 
 const SUGGESTIONS = [
-  { topic: TOPICS[0], label: 'ADMISSIONS', text: 'How can I apply to BNBU?' },
+  { topic: TOPICS[0], label: 'ADMISSIONS', text: 'How do I apply to BNBU?' },
   { topic: TOPICS[1], label: 'SCHOLARSHIPS', text: 'What scholarships are available?' },
-  { topic: TOPICS[2], label: 'PROGRAMMES', text: 'Explore undergraduate programmes' },
-  { topic: TOPICS[3], label: 'CAMPUS LIFE', text: 'Learn about student accommodation' },
+  { topic: TOPICS[2], label: 'PROGRAMMES', text: 'What undergraduate programmes does BNBU offer?' },
+  { topic: TOPICS[3], label: 'ACCOMMODATION', text: 'What accommodation options are available?' },
 ];
 
 function TopicIcon({ topic }: { topic: string }) {
@@ -43,6 +43,9 @@ export default function MainPage() {
   const [statusError, setStatusError] = useState('');
   const bottomRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const availabilityMessage = statusError || (overview
+    ? overview.entry_count || overview.document_count ? '' : 'University information will be available soon.'
+    : 'Checking availability…');
 
   useEffect(() => {
     let active = true;
@@ -84,13 +87,13 @@ export default function MainPage() {
   return (
     <div className="campus-app">
       <header className="site-header">
-        <a className="brand" href="/" aria-label="BNBU chatbot home"><span className="wordmark">BNBU<span> /</span></span><span className="brand-caption">YOUR CAMPUS. YOUR POSSIBILITIES.</span></a>
+        <a className="brand" href="/" aria-label="BNBU chatbot home"><span className="wordmark">BNBU<span> /</span></span><span className="brand-caption">BNBU INFORMATION ASSISTANT</span></a>
         <div className="header-identity"><a className="header-section" href="https://www.bnbu.edu.cn/en/" target="_blank" rel="noopener noreferrer">Explore BNBU</a><span className="header-divider" /><span className="header-caption">INFORMATION ASSISTANT</span></div>
         <button className="new-chat" onClick={startNewChat} disabled={isLoading}>New chat <span aria-hidden="true">＋</span></button>
       </header>
       <aside className="topic-panel">
         <div className="topic-navigation">
-        <p className="section-label"><span>EXPLORE</span>YOUR POSSIBILITIES</p>
+        <p className="section-label"><span>Browse topics</span></p>
         <nav aria-label="Common questions by topic">
           {TOPICS.map(topic => <section className="topic-group" key={topic.id} aria-labelledby={`topic-${topic.id}`}>
             <h2 className="topic-heading" id={`topic-${topic.id}`}>
@@ -108,26 +111,25 @@ export default function MainPage() {
           </section>)}
         </nav>
         </div>
-        <div className="sidebar-note"><span className="sidebar-index" aria-hidden="true">01 — 05</span><strong>Know more.<br />Go further.</strong><p>Choose a topic or ask your own question.</p></div>
+        <div className="sidebar-note"><p>Choose a topic or ask your own question.</p></div>
       </aside>
       <main className="chat-panel">
-        <div className="edge-decoration" aria-hidden="true"><span>DISCOVER</span><small>KNOWLEDGE OPENS POSSIBILITIES</small></div>
+        <div className="edge-decoration" aria-hidden="true"><span>DISCOVER</span><small>BNBU INFORMATION</small></div>
         <header className="page-header">
-          <h1>Ask about BNBU</h1><span>YOUR NEXT CHAPTER STARTS HERE</span>
+          <h1>Ask about BNBU</h1>
         </header>
-        <div className={'kb-status' + (statusError ? ' status-error' : '')} role="status">
+        {availabilityMessage && <div className={'kb-status' + (statusError ? ' status-error' : '')} role="status">
           <span className="status-dot" />
-          {statusError || (overview ? overview.entry_count || overview.document_count ? 'English · Official university information' : 'University information will be available soon.' : 'Checking availability…')}
-        </div>
+          {availabilityMessage}
+        </div>}
         <section className="conversation" aria-label="Chat messages" aria-live="polite" aria-relevant="additions text">
           {!messages.length && <div className="welcome">
             <div className="welcome-content">
-            <p className="welcome-label"><span aria-hidden="true">01 /</span> YOUR CAMPUS. YOUR STORY.</p>
-            <h2><span>Every question.</span><em>A new possibility.</em></h2>
+            <h2><span>What would you like</span><em>to know about BNBU?</em></h2>
             <p className="welcome-description">From your first application to everyday campus life,<br />find your next step at BNBU.</p>
-            <div className="suggestions-heading"><h3>A place to begin</h3><span>EXPLORE THE POSSIBILITIES</span></div>
+            <div className="suggestions-heading"><h3>Suggested questions</h3></div>
             <div className="suggestions">{SUGGESTIONS.map(suggestion =>
-              <button key={suggestion.topic.id} disabled={isLoading} onClick={() => chooseTopic(suggestion.topic.prompt, suggestion.topic.id)}><span className="suggestion-label">{suggestion.label} <span aria-hidden="true">↗</span></span><span>{suggestion.text}</span></button>
+              <button key={suggestion.topic.id} disabled={isLoading} onClick={() => chooseTopic(suggestion.text, suggestion.topic.id)}><span className="suggestion-label">{suggestion.label} <span aria-hidden="true">↗</span></span><span>{suggestion.text}</span></button>
             )}</div>
             </div>
           </div>}

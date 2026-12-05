@@ -34,6 +34,11 @@ class FuzzySearchTests(unittest.TestCase):
                 self.assertTrue(actual)
                 self.assertEqual([hit['entry']['id'] for hit in actual], [hit['entry']['id'] for hit in expected])
 
+    def test_scope_words_are_corrected_even_when_ignored_by_lexical_scoring(self):
+        self.assertEqual(normalize_query('undergradute programme', self.vocabulary), 'undergraduate programme')
+        self.assertEqual(normalize_query('internatinal applicants in 2027', self.vocabulary),
+                         'international applicants in 2027')
+
     def test_new_content_automatically_supplies_spelling_candidates(self):
         # Synthetic topic: no correction table or real university fact involved.
         record = {'id': 'synthetic', 'category': 'programmes', 'subcategory': 'test',
