@@ -1,5 +1,6 @@
 # BNBU Information Chatbot
 
+BNBU information chatbot with a React frontend, FastAPI backend, and a local FAQ and policy knowledge base.
 面向本科申请者和家长的英文校园信息问答系统。沿用 React + TypeScript + Vite 前端与 FastAPI 后端，改为静态分层 FAQ 知识库，不进行实时爬取。
 
 ## 启动
