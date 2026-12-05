@@ -99,6 +99,32 @@ class CuratedKnowledgeTests(unittest.TestCase):
             with self.subTest(question=question):
                 self.assertEqual(self.kb.search(question, self.entries), [])
 
+    def test_english_test_requirements_retrieve_only_admissions_evidence(self):
+        questions = (
+            'What TOEFL and IELTS scores are required for international applicants?',
+            'What TOEFL score is required for international applicants?',
+            'What IELTS score is required for international applicants?',
+            'What are the English language requirements for international applicants?',
+        )
+        for question in questions:
+            with self.subTest(question=question):
+                with patch.dict(os.environ, {'BNBU_GENERATE_ANSWERS': 'false'}):
+                    result = AgentService(self.kb).process_user_input(question)
+                self.assertTrue(result['matched'])
+                self.assertEqual([source['id'] for source in result['sources']], ['international_008'])
+                for score in ('79', '60', '6.0'):
+                    self.assertIn(score, result['response'])
+                self.assertNotIn('English Language Centre', result['response'])
+                self.assertNotIn('may not cover every part', result['response'])
+
+    def test_combined_english_tests_keep_applicant_and_year_boundaries(self):
+        for question in (
+            'What TOEFL and IELTS scores are required for mainland applicants?',
+            'What TOEFL and IELTS scores are required for international applicants in 2027?',
+        ):
+            with self.subTest(question=question):
+                self.assertEqual(self.kb.search(question, self.entries), [])
+
     def test_faq_answer_sources_and_cross_category_retrieval(self):
         with patch.dict(os.environ, {'BNBU_GENERATE_ANSWERS': 'false'}):
             result = AgentService(self.kb).process_user_input('When is the 2026 international application deadline?')

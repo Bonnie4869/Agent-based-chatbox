@@ -57,7 +57,9 @@ export default function MainPage() {
     window.addEventListener('focus', refresh);
     return () => { active = false; window.removeEventListener('focus', refresh); };
   }, [messages.length]);
-  useEffect(() => { bottomRef.current?.scrollIntoView({ behavior: 'smooth' }); }, [messages, isLoading]);
+  useEffect(() => {
+    if (messages.length || isLoading) bottomRef.current?.scrollIntoView({ behavior: 'smooth' });
+  }, [messages, isLoading]);
 
   const chooseTopic = (prompt: string, topicId?: string) => {
     setInput(prompt);
@@ -68,6 +70,7 @@ export default function MainPage() {
     clearMessages();
     setInput('');
     setActiveTopic(null);
+    bottomRef.current?.parentElement?.scrollTo({ top: 0 });
     inputRef.current?.focus();
   };
   const submit = (event: React.FormEvent) => {
@@ -80,11 +83,14 @@ export default function MainPage() {
 
   return (
     <div className="campus-app">
-      <aside className="topic-panel">
-        <a className="brand" href="/" aria-label="BNBU chatbot home"><span className="wordmark">BNBU<span> /</span></span><span className="brand-caption">Information assistant</span></a>
+      <header className="site-header">
+        <a className="brand" href="/" aria-label="BNBU chatbot home"><span className="wordmark">BNBU<span> /</span></span><span className="brand-caption">YOUR CAMPUS. YOUR POSSIBILITIES.</span></a>
+        <div className="header-identity"><a className="header-section" href="https://www.bnbu.edu.cn/en/" target="_blank" rel="noopener noreferrer">Explore BNBU</a><span className="header-divider" /><span className="header-caption">INFORMATION ASSISTANT</span></div>
         <button className="new-chat" onClick={startNewChat} disabled={isLoading}>New chat <span aria-hidden="true">＋</span></button>
+      </header>
+      <aside className="topic-panel">
         <div className="topic-navigation">
-        <p className="section-label">EXPLORE YOUR POSSIBILITIES</p>
+        <p className="section-label"><span>EXPLORE</span>YOUR POSSIBILITIES</p>
         <nav aria-label="Common questions by topic">
           {TOPICS.map(topic => <section className="topic-group" key={topic.id} aria-labelledby={`topic-${topic.id}`}>
             <h2 className="topic-heading" id={`topic-${topic.id}`}>
@@ -102,11 +108,12 @@ export default function MainPage() {
           </section>)}
         </nav>
         </div>
-        <div className="sidebar-note"><strong>Know more. Go further.</strong><p>Choose a topic or ask your own question.</p></div>
+        <div className="sidebar-note"><span className="sidebar-index" aria-hidden="true">01 — 05</span><strong>Know more.<br />Go further.</strong><p>Choose a topic or ask your own question.</p></div>
       </aside>
       <main className="chat-panel">
+        <div className="edge-decoration" aria-hidden="true"><span>DISCOVER</span><small>KNOWLEDGE OPENS POSSIBILITIES</small></div>
         <header className="page-header">
-          <h1>Ask about BNBU</h1><span>INFORMATION ASSISTANT</span>
+          <h1>Ask about BNBU</h1><span>YOUR NEXT CHAPTER STARTS HERE</span>
         </header>
         <div className={'kb-status' + (statusError ? ' status-error' : '')} role="status">
           <span className="status-dot" />
@@ -114,11 +121,11 @@ export default function MainPage() {
         </div>
         <section className="conversation" aria-label="Chat messages" aria-live="polite" aria-relevant="additions text">
           {!messages.length && <div className="welcome">
-            <div className="outline-word" aria-hidden="true">DISCOVER</div>
             <div className="welcome-content">
-            <p className="welcome-label">YOUR CAMPUS. YOUR STORY.</p>
-            <h2>Every question.<br /><em>A new possibility.</em></h2>
+            <p className="welcome-label"><span aria-hidden="true">01 /</span> YOUR CAMPUS. YOUR STORY.</p>
+            <h2><span>Every question.</span><em>A new possibility.</em></h2>
             <p className="welcome-description">From your first application to everyday campus life,<br />find your next step at BNBU.</p>
+            <div className="suggestions-heading"><h3>A place to begin</h3><span>EXPLORE THE POSSIBILITIES</span></div>
             <div className="suggestions">{SUGGESTIONS.map(suggestion =>
               <button key={suggestion.topic.id} disabled={isLoading} onClick={() => chooseTopic(suggestion.topic.prompt, suggestion.topic.id)}><span className="suggestion-label">{suggestion.label} <span aria-hidden="true">↗</span></span><span>{suggestion.text}</span></button>
             )}</div>

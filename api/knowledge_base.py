@@ -18,6 +18,7 @@ STOPWORDS = set("a an the is are was were be been do does did can could would sh
 STOPWORDS.difference_update({"where", "when"})
 STOPWORDS.update({"international", "mainland", "domestic", "applicant", "applicants", "student", "students"})
 STOPWORDS.update({'available', 'as', 'there', 'any', 'some'})
+STOPWORDS.update({'have', 'has', 'their', 'them', 'they'})
 ALIASES = {
     "dorm": "accommodation", "dorms": "accommodation", "dormitory": "accommodation",
     "dormitories": "accommodation", "housing": "accommodation", "hostel": "accommodation",
@@ -26,6 +27,10 @@ ALIASES = {
     "programmes": "programme", "majors": "programme", "major": "programme",
     "scholarships": "scholarship", "fees": "cost", "fee": "cost", "costs": "cost",
     "prices": "cost", "price": "cost", "facilities": "facility",
+    "scores": "score", "required": "requirement", "requirements": "requirement",
+    "enrolment": "enrolled", "enrollment": "enrolled",
+    "faculties": "faculty", "schools": "school", "offers": "offer",
+    "rooms": "room", "types": "type", "halls": "hall", "buildings": "building",
 }
 
 def query_vocabulary(records):
@@ -192,17 +197,41 @@ class KnowledgeBase:
         weights = {t: 1 + math.log((len(entries) + 1) / (frequency[t] + 1)) for t in query}
         total = sum(weights.values())
         matches = []
+        complete_matches = []
+        direct_matches = []
         for entry, questions in zip(entries, variants):
             best = 0.0
-            for candidate in questions:
+            # Paraphrases describe the same answer. Pool their vocabulary so a
+            # question can ask about two details named in separate variants.
+            combined = set().union(*questions)
+            for candidate in [*questions, combined]:
                 overlap = query & candidate
                 coverage = sum(weights[t] for t in overlap) / total
                 precision = len(overlap) / max(len(candidate), 1)
                 score = 0.8 * coverage + 0.2 * precision
                 if coverage >= 0.55:
                     best = max(best, score)
+            # Detailed questions may name facts found only in the answer. Use
+            # that text as secondary evidence, with stricter coverage and at
+            # least two question-side anchors to avoid incidental body matches.
+            if best < 0.6 and len(query & combined) >= 2:
+                evidence = combined | set(tokens(entry['answer']))
+                coverage = sum(weights[t] for t in query & evidence) / total
+                if coverage >= 0.75:
+                    precision = len(query & combined) / max(len(combined), 1)
+                    best = max(best, 0.8 * coverage + 0.2 * precision)
             if best >= 0.6:
                 metadata = set(tokens(entry["category"].replace("_", " ") + " " + entry["subcategory"].replace("_", " ")))
-                matches.append({"entry": entry, "score": round(best + 0.02 * bool(query & metadata), 4)})
+                match = {"entry": entry, "score": round(best + 0.02 * bool(query & metadata), 4)}
+                matches.append(match)
+                if query <= combined:
+                    complete_matches.append(match)
+                if any(query <= candidate for candidate in questions):
+                    direct_matches.append(match)
+        # When one FAQ covers the entire question, incidental partial matches
+        # (e.g. English centre services for an admissions requirement) add noise.
+        # Keep partial matches for questions requiring several different FAQs.
+        if direct_matches or complete_matches:
+            matches = direct_matches or complete_matches
         return sorted(matches, key=lambda x: (-x["score"], x["entry"]["id"]))[:limit]
 
