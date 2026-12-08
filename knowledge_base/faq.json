@@ -453,6 +453,7 @@
   },
   {
     "id": "mainland_music_tuition",
+    "programme_names": ["Music Performance"],
     "category": "tuition_scholarships",
     "subcategory": "tuition_fees",
     "question": "What tuition fee does the mainland admissions FAQ list for Music Performance?",
@@ -472,6 +473,8 @@
   },
   {
     "id": "mainland_accommodation_fees",
+    "overview_topic": "accommodation",
+    "overview_answer": "**Accommodation fees**\n\nThe mainland admissions page gives the following rates per academic year:\n\n- Two-person room: **RMB 6,400**\n- Three-person room: **RMB 4,000**\n- Four-person room: **RMB 3,500**\n\nPlease confirm the rates for your entry year. The page does not specify an academic year or international student rates; any revised official rates will apply.",
     "category": "accommodation",
     "subcategory": "accommodation_fees",
     "question": "What accommodation fees does the mainland admissions FAQ list?",
@@ -777,6 +780,8 @@
   },
   {
     "id": "student_hall_overview",
+    "overview_topic": "accommodation",
+    "overview_answer": "BNBU offers on-campus accommodation at its Phase I and Phase II campuses.",
     "category": "accommodation",
     "subcategory": "hall_community",
     "question": "How many student hall communities does BNBU have?",
@@ -964,6 +969,8 @@
   },
   {
     "id": "accommodation_phase_comparison",
+    "overview_topic": "accommodation",
+    "overview_answer": "**Rooms and facilities**\n\n- **Phase I:** Two-, three- and four-person rooms.\n- **Phase II:** \"2+2\" rooms, with dining tables.\n\nRooms have bathrooms, air conditioning, study furniture and wardrobes. Both campuses also have shared self-study rooms, laundry rooms and social spaces.",
     "category": "accommodation",
     "subcategory": "room_comparison",
     "question": "How do Phase I and Phase II accommodation differ?",

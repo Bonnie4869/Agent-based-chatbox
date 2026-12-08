@@ -8,7 +8,7 @@ from urllib.request import Request, urlopen
 from urllib.parse import urlparse
 from api.knowledge_base import KnowledgeBase, normalize_query, query_vocabulary, tokens
 from api.prompts import FALLBACK, SCHOLARSHIP_FALLBACK, build_messages
-from api.document_store import AWARDS, DocumentStore, concepts, sections
+from api.document_store import AWARDS, DocumentStore, concepts, expand_award_query, sections
 from api.query_plan import plan_question, dimension_supported
 
 logger = logging.getLogger(__name__)
@@ -36,7 +36,15 @@ class AgentService:
         vocabulary = query_vocabulary(entries) | query_vocabulary(policy_index['chunks'])
         # Planning needs the same spelling tolerance as retrieval. Otherwise a
         # misspelled topic becomes "other" before the retriever can correct it.
-        plan = plan_question(normalize_query(user_input, vocabulary))
+        academic_names = {entry['faculty_or_school'] for entry in entries if entry.get('faculty_or_school')}
+        academic_names.update(name for entry in entries for name in entry.get('listed_programmes', []))
+        # Faculty homepage additions can be searchable without belonging to
+        # the admissions catalogue; protect their names without changing that
+        # distinction in the stored programme lists.
+        academic_names.update(match.group(1) for entry in entries if entry.get('faculty_or_school')
+                              for alternative in entry.get('alternative_questions', [])
+                              if (match := re.fullmatch(r'Does BNBU offer (.+)\?', alternative)))
+        plan = plan_question(normalize_query(user_input, vocabulary), academic_names=academic_names)
         if plan:
             return self._answer_parts(user_input, plan, entries, vocabulary)
         result = self._answer_single(user_input, entries, vocabulary)
@@ -46,11 +54,24 @@ class AgentService:
 
     def _answer_parts(self, question, plan, entries, vocabulary):
         parts, sources, output = [], {}, []
+        normalized_question = normalize_query(question, vocabulary)
+        faculties = [entry for entry in entries if entry.get('faculty_or_school') and
+                     re.search(r'\b' + re.escape(entry['faculty_or_school']) + r'\b', normalized_question, re.I)]
         counts = {'faq_count': 0, 'document_chunk_count': 0}
         for part in plan:
             scoped_entries = [entry for entry in entries
                               if (not part.category or entry['category'] == part.category)
                               and dimension_supported(entry, part)]
+            if part.topic == 'tuition' and len(faculties) == 1:
+                # A programme-specific exception is relevant only when the
+                # requested faculty offers that programme. General fee records
+                # retain their original applicant/year caveats.
+                programmes = set(faculties[0].get('listed_programmes', []))
+                scoped_entries = [entry for entry in scoped_entries
+                                  if not entry.get('programme_names') or
+                                  programmes.intersection(entry['programme_names']) or
+                                  any(re.search(r'\b' + re.escape(name) + r'\b', part.question, re.I)
+                                      for name in entry['programme_names'])]
             result = self._answer_single(part.question, scoped_entries, vocabulary,
                                          allow_generation=False,
                                          allow_documents=part.topic == 'scholarships',
@@ -96,6 +117,9 @@ class AgentService:
     def _answer_single(self, user_input, entries, vocabulary, *, allow_generation=True, allow_documents=True,
                        include_coverage_note=True):
         search_query = normalize_query(user_input, vocabulary)
+        expanded_query = expand_award_query(search_query)
+        award_shorthand = expanded_query != search_query
+        search_query = expanded_query
         faq_matches = self.knowledge_base.search(search_query, entries, vocabulary=vocabulary)
         document_matches = self.document_store.search(search_query, vocabulary=vocabulary) if allow_documents else []
         if not faq_matches and not document_matches:
@@ -136,7 +160,7 @@ class AgentService:
         mode = "faq" if faqs else "document"
         if allow_generation and os.getenv("BNBU_GENERATE_ANSWERS", "false").lower() == "true":
             try:
-                response = self._generate(user_input, selected)
+                response = self._generate(search_query if award_shorthand else user_input, selected)
                 mode = "generated"
             except HTTPError as error:
                 try:

@@ -41,6 +41,13 @@ HEADING = re.compile(r'^(?:##\s+|[IVX]+\.\s)')
 CJK = re.compile(r'[\u3400-\u9fff]')
 
 
+def expand_award_query(question):
+    """Recognize a bare award keyword without rewriting questions about people."""
+    if re.fullmatch(r"\s*president(?:['’]s)?\s*[?.!]?\s*", question, re.I):
+        return "President's Honor Award"
+    return question
+
+
 def concepts(text):
     text = text.replace('’', "'")
     return {name for name, patterns in CONCEPTS.items() if any(re.search(pattern, text, re.I) for pattern in patterns)}
@@ -173,6 +180,7 @@ class DocumentStore:
     def search(self, question, limit=3, vocabulary=None):
         index = self.load() if vocabulary is None else None
         question = normalize_query(question, query_vocabulary(index['chunks']) if vocabulary is None else vocabulary)
+        question = expand_award_query(question)
         query_concepts = concepts(question)
         if not query_concepts & (AWARDS | {'scholarship', 'aid', 'loan'}):
             return []

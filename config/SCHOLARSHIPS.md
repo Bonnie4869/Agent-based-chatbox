@@ -1,19 +1,19 @@
-# 奖助学金详情页采集
+# Collecting Scholarship and Financial Aid Detail Pages
 
-配置文件为 `config/scholarship_sources.json`。入口是学生事务处奖助学金通知公告页；该页面是文章列表，不适用 FAQ 问题/答案选择器。
+The configuration file is `config/scholarship_sources.json`. The entry point is the Student Affairs Office scholarship and financial aid announcements page. This page is an article listing, so FAQ question and answer selectors do not apply.
 
-从内层项目目录运行：
+Run the following command from the inner project directory:
 
 ```powershell
 python .\scripts\collect_scholarship_pages.py --fetch
 ```
 
-程序在线读取入口的 `a.pro-title` 链接，限制同一网站和指定详情路径，按标题关键词选择政策简介、评选/实施办法及奖助学金一览表，排除名单公示。默认最多抓取 6 个详情页，不自动翻页或继续递归。
+The script reads `a.pro-title` links from the entry page online, restricting collection to the same website and the configured detail path. Title keywords select policy introductions, selection or implementation rules, and scholarship and financial aid overview tables, while excluding published name lists. By default, it collects at most 6 detail pages, without automatically following pagination or crawling recursively.
 
-`index_url` 可更换入口；`include_title_keywords`、`exclude_title_keywords` 控制文章筛选；`max_detail_pages` 控制数量；`detail_content_selector` 指定详情正文区域。目前此站点使用 `div.v_news_content`。新页面结构需要重新验证。
+Use `index_url` to change the entry point, `include_title_keywords` and `exclude_title_keywords` to filter articles, `max_detail_pages` to control the number of pages, and `detail_content_selector` to identify the main content area. The current website uses `div.v_news_content`. New page structures require validation.
 
-HTML 快照及每页 JSON 保存在 `knowledge_base/raw/scholarships/`；`collection_report.json` 记录抓取状态。去掉 --fetch 可以从本地快照重新提取。
+HTML snapshots and per-page JSON files are saved in `knowledge_base/raw/scholarships/`. Collection status is recorded in `collection_report.json`. Omit `--fetch` to extract content again from local snapshots.
 
-JSON 包含详情页来源、列表入口、正文、附件链接、图片及正文中的年份。`year_mentions` 仅表示文本里出现了这些年份，不代表政策适用年份。图片和 PDF 附件不会自动 OCR 或解析，需要继续检查。所有文档标为 needs_review，尚未翻译、拆成 FAQ 或写入正式知识库。
+The JSON includes the detail page source, listing page entry point, body text, attachment links, images, and years mentioned in the text. `year_mentions` only records years appearing in the text; it does not establish the policy's applicable year. Images and PDF attachments are not automatically processed with OCR or parsed and require further inspection. All collected documents are marked `needs_review`; they have not yet been translated, converted into FAQs, or added to the production knowledge base.
 
-后续整理英文 FAQ 时，应使用具体政策详情页作为 source_url，并核对适用学年、在校生年级、新生/在校生身份和申请人条件。不要把在校生奖学金直接当作新生入学奖学金，也不要从获奖名单推导通用申请资格。
+When preparing English FAQs, use the specific policy detail page as `source_url` and verify the applicable academic year, current students' year of study, new or continuing student status, and applicant requirements. Do not treat scholarships for continuing students as entrance scholarships for new students, or infer general eligibility from award recipient lists.

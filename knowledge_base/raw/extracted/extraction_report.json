@@ -1,14 +1,13 @@
 {
-  "extracted_at": "2026-11-29T01:23:13+08:00",
-  "successful_pages": 2,
-  "failed_pages": 0,
-  "record_count": 30,
+  "extracted_at": "2026-12-08T20:26:17+08:00",
+  "successful_pages": 0,
+  "failed_pages": 2,
+  "record_count": 0,
   "pages": [
     {
       "id": "admissions_faq",
-      "status": "ok",
-      "output": "D:\\UIC\\CDS\\Y4S1\\eTech\\group\\Agent-based-QA-financial-report-system-master\\Agent-based-QA-financial-report-system-master\\knowledge_base\\raw\\extracted\\admissions_faq.json",
-      "record_count": 13
+      "status": "error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>"
     },
     {
       "id": "admissions_other_questions",
@@ -16,9 +15,8 @@
     },
     {
       "id": "admissions_guide_international",
-      "status": "ok",
-      "output": "D:\\UIC\\CDS\\Y4S1\\eTech\\group\\Agent-based-QA-financial-report-system-master\\Agent-based-QA-financial-report-system-master\\knowledge_base\\raw\\extracted\\admissions_guide_international.json",
-      "record_count": 17
+      "status": "error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>"
     }
   ]
 }

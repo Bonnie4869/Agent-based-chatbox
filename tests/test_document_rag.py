@@ -56,6 +56,43 @@ class DocumentRAGTests(unittest.TestCase):
                          ['II. Eligibility', 'V. Award Amounts', 'IV. Application'])
         self.assertTrue(all(hit['entry']['document_id'] == 'sao_scholarship_7779' for hit in hits))
 
+    def test_bare_president_keyword_returns_award_evidence(self):
+        expected = self.store.search("President's Honor Award")
+        self.assertTrue(expected)
+        for question in ('president', ' President? ', "president's", 'PRESIDENT'):
+            with self.subTest(question=question):
+                hits = self.store.search(question)
+                self.assertEqual([hit['entry']['id'] for hit in hits],
+                                 [hit['entry']['id'] for hit in expected])
+                with patch.dict(os.environ, {'BNBU_GENERATE_ANSWERS': 'false'}), \
+                        patch.object(self.service, '_generate') as generate:
+                    result = self.service.process_user_input(question)
+                self.assertTrue(result['matched'])
+                self.assertEqual(result['answer_mode'], 'document')
+                self.assertNotIn('Do you mean', result['response'])
+                self.assertIn('80,000', result['response'])
+                self.assertTrue(all(source['document_id'] == 'sao_scholarship_7789'
+                                    for source in result['sources']))
+                generate.assert_not_called()
+
+    def test_president_shorthand_generation_uses_the_award_question(self):
+        with patch.dict(os.environ, {'BNBU_GENERATE_ANSWERS': 'true'}), \
+                patch.object(self.service, '_generate', return_value='Award information.') as generate:
+            result = self.service.process_user_input('president')
+        self.assertEqual(result['answer_mode'], 'generated')
+        self.assertEqual(generate.call_args.args[0], "President's Honor Award")
+        self.assertTrue(generate.call_args.args[1])
+
+    def test_president_person_questions_do_not_return_award_policies(self):
+        for question in ("Who is BNBU's president?", 'Who is the president?',
+                         'Who is the vice president?', 'presidential'):
+            with self.subTest(question=question), patch.object(self.service, '_generate') as generate:
+                self.assertEqual(self.store.search(question), [])
+                result = self.service.process_user_input(question)
+                self.assertFalse(result['matched'])
+                self.assertEqual(result['sources'], [])
+                generate.assert_not_called()
+
     def test_incomplete_scholarship_word_matches_the_same_policy(self):
         expected = self.store.search('first class scholarship')
         for question in ['first class scholarshi', 'first class scholarsh', 'First Class Scholorship']:

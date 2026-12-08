@@ -22,6 +22,10 @@ STOPWORDS.update({'have', 'has', 'their', 'them', 'they'})
 ALIASES = {
     "dorm": "accommodation", "dorms": "accommodation", "dormitory": "accommodation",
     "dormitories": "accommodation", "housing": "accommodation", "hostel": "accommodation",
+    "hostels": "accommodation",
+    "accommodate": "accommodation", "accommodates": "accommodation",
+    "accommodated": "accommodation", "accommodating": "accommodation",
+    "accommodations": "accommodation",
     "apply": "application", "applying": "application", "applications": "application",
     "admission": "admissions", "program": "programme", "programs": "programme",
     "programmes": "programme", "majors": "programme", "major": "programme",
@@ -189,6 +193,19 @@ class KnowledgeBase:
         query = set(tokens(question)) - years
         if not query:
             return []
+        # A bare accommodation topic covers rooms, facilities and published
+        # fees. General descriptions lead; scoped fee records retain their
+        # caveats. Apply this after filtering for requested years/groups.
+        if 'accommodation' in query and query <= {'accommodation', 'option', 'options'} and not groups and not phases:
+            overviews = [entry for entry in entries
+                         if entry.get('overview_topic') == 'accommodation']
+            overviews.sort(key=lambda entry: entry.get('applicant_group', 'all') != 'all')
+            if overviews:
+                # Broad questions need a student-facing introduction. Keep
+                # detailed answers (bed sizes, counting units, etc.) available
+                # for specific questions instead of concatenating them here.
+                return [{'entry': {**entry, 'answer': entry.get('overview_answer', entry['answer'])},
+                         'score': 1.0} for entry in overviews[:limit]]
         # A broad subject request should show the catalogue, not an incidental
         # match such as changing majors that happens to contain "programme".
         if query == {'programme'}:

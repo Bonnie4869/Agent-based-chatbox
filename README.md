@@ -1,11 +1,10 @@
 # BNBU Information Chatbot
 
+An English campus information chatbot for undergraduate applicants and their parents, with a React + TypeScript + Vite frontend, a FastAPI backend, and a local, hierarchical FAQ and policy knowledge base. The chatbot does not crawl websites during conversations.
 
-面向本科申请者和家长的英文校园信息问答系统。沿用 React + TypeScript + Vite 前端与 FastAPI 后端，改为静态分层 FAQ 知识库，不进行实时爬取。
+## Getting Started
 
-## 启动
-
-Python 3.10+，Node.js 18+。从本 README 所在目录操作：
+Requirements: Python 3.10+ and Node.js 18+. Run the following commands from the directory containing this README:
 
 ```powershell
 python -m venv .venv
@@ -13,7 +12,7 @@ python -m venv .venv
 .venv\Scripts\python.exe -m uvicorn api.main:app --host 127.0.0.1 --port 8000 --reload
 ```
 
-另开一个终端：
+Open another terminal:
 
 ```powershell
 cd frontend
@@ -21,21 +20,21 @@ npm ci
 npm run dev
 ```
 
-访问 http://localhost:3000 ，接口文档在 http://localhost:8000/docs 。本地 FAQ 回答无需 API key；模型生成使用下述配置。无匹配内容时返回英文兜底。
+Open [the chatbot](http://localhost:3000). API documentation is available at [http://localhost:8000/docs](http://localhost:8000/docs). Local FAQ answers do not require an API key; model generation uses the configuration below. When no matching content is found, the service returns a fixed English fallback response.
 
-Windows 也可以从项目根目录运行 `start_frontend.bat` 启动前端。若 PowerShell 提示 npm 无法识别，需要先安装 Node.js LTS（包含 npm），然后重开终端。在 Node.js 默认安装路径下，该启动脚本也能处理旧终端尚未更新 PATH 的情况。PowerShell 若阻止 npm.ps1，可使用 `npm.cmd run dev`。
+On Windows, you can also run `start_frontend.bat` from the project root to start the frontend. If PowerShell does not recognize npm, install Node.js LTS (which includes npm), then reopen the terminal. When Node.js is installed in its default location, the startup script can also handle an existing terminal whose PATH has not yet updated. If PowerShell blocks npm.ps1, use `npm.cmd run dev`.
 
-## 补充知识库
+## Updating the Knowledge Base
 
-编辑 `knowledge_base/faq.json`，参考 `knowledge_base/faq.template.json` 和 `knowledge_base/README.md`。目前包含 53 条英文问答：原有 33 条招生等问答，另有 5 条校园设施、历史建设规划、位置、地图及照片入口，以及 9 条英文住宿问答（苑舍名单、管理支持、两期房型及设施）、5 条专业目录及学院归属问答，保留原文出处及申请人和年份范围。照片和地图只保存官方页面链接，不下载图片。奖学金另由下述政策文档覆盖；具体专业介绍与课程要求、设施开放时间及预约规则等内容仍需继续补充。
+Edit `knowledge_base/faq.json`, using `knowledge_base/faq.template.json` and `knowledge_base/README.md` as references. The knowledge base currently contains 53 English FAQs: the original 33 entries covering admissions and related topics, 5 entries covering campus facilities, historical construction plans, location, and map and photo links, 9 accommodation entries covering residential college names, management support, and room types and facilities across both phases, and 5 entries covering programme listings and faculty affiliations. Entries retain their original sources and applicant and year scope. Photos and maps are provided as official page links; images are not downloaded. Scholarships are covered separately by the policy documents below. Detailed programme descriptions, curriculum requirements, facility opening hours, and booking rules still need to be added.
 
-层级由 `category → subcategory → FAQ` 表达。每次请求读取最新文件，无须建索引或重启。原始爬取正文可留在 `knowledge_base/raw/`，仅放入 raw 不会自动参与问答。
+The hierarchy is `category → subcategory → FAQ`. Each request reads the latest FAQ file, so FAQ updates do not require indexing or a restart. Original scraped content can be kept in `knowledge_base/raw/`; storing files there does not automatically make them available for answers.
 
-长篇政策已接入独立文档索引：当前有 5 份奖助学金政策、79 个英文小节/段落块。正式 FAQ 和政策知识都只存英文，中文原文只保留在 `knowledge_base/raw/` 供追溯。英文政策在 `knowledge_base/documents/`（2 份官方英文、3 份整理译文），文档清单在 `config/document_sources.json`。确认英文内容、来源和范围元数据后，执行 `python .\scripts\build_document_index.py` 建立或更新索引。详见 [文档知识库说明](knowledge_base/DOCUMENTS.md)。该检索使用本地英文关键词，不使用 embedding 或向量数据库。
+Long policy documents use a separate document index, currently containing 5 scholarship and financial aid policies split into 79 English section or paragraph chunks. Production FAQ and policy content is English only; Chinese originals are retained only in `knowledge_base/raw/` for traceability. English policies are stored in `knowledge_base/documents/` (2 official English documents and 3 prepared translations), with the document manifest in `config/document_sources.json`. After verifying the English content, sources, and scope metadata, run `python .\scripts\build_document_index.py` to build or update the index. See the [document knowledge base guide](knowledge_base/DOCUMENTS.md) for details. Retrieval uses local English keywords, without embeddings or a vector database.
 
-## 智谱 GLM-4.7-Flash
+## Zhipu GLM-4.7-Flash
 
-已选择智谱 GLM-4.7-Flash，并在 `.env` 中启用模型生成。你需要从 BigModel 平台获取密钥，填写同一文件中的 `ZHIPU_API_KEY`：
+The selected model is Zhipu GLM-4.7-Flash, with model generation enabled in `.env`. Obtain a key from the BigModel platform and set `ZHIPU_API_KEY` in the same file:
 
 ```dotenv
 BNBU_GENERATE_ANSWERS=true
@@ -44,48 +43,48 @@ OPENAI_BASE_URL=https://open.bigmodel.cn/api/paas/v4
 BNBU_MODEL=glm-4.7-flash
 ```
 
-智谱使用独立的 `ZHIPU_API_KEY`，不会读取旧服务的 `OPENAI_API_KEY`。原密钥已保留。保存配置后重启后端。接口格式参考 [官方文档](https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash)，免费政策和限流以平台为准。
+Zhipu uses a separate `ZHIPU_API_KEY` and does not read the previous provider's `OPENAI_API_KEY`. The previous key has been retained. Restart the backend after saving the configuration. See the [official documentation](https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash) for the API format; free usage policies and rate limits are determined by the platform.
 
-密钥配置完成后，可以运行不依赖正式知识库的连接测试：
+After configuring the key, run a connection test that does not depend on the production knowledge base:
 
 ```powershell
 .venv\Scripts\python.exe scripts/check_model.py
 ```
 
-这个测试只发送合成测试消息，不上传正式知识库，也不打印密钥。`GET /api/health` 的 `generation.configured` 只表示配置齐全，不代表已验证连接。
+This test sends only synthetic test messages. It does not upload the production knowledge base or print the key. The `generation.configured` field in `GET /api/health` indicates only that the required configuration is present; it does not confirm a successful connection.
 
-只有检索成功时才发送问题和相关 FAQ 给提供商；缺密钥、超时、限流、空回复或输出截断时返回 FAQ 原文。后端模型请求超时为 60 秒，前端等待为 75 秒。密钥只配置在后端。知识库为空时仍直接兜底，不调用模型。
+The question and relevant FAQs are sent to the provider only when retrieval succeeds. If the key is missing, the request times out or is rate-limited, or the model returns an empty or truncated response, the service returns the original FAQ text. The backend model request timeout is 60 seconds, and the frontend waits up to 75 seconds. Keys are configured only on the backend. An empty knowledge base produces a fallback response without calling the model.
 
-要切回纯 FAQ 模式，设置 `BNBU_GENERATE_ANSWERS=false`。其他兼容服务仍可使用 `OPENAI_API_KEY`、`OPENAI_BASE_URL`、`BNBU_MODEL` 三项配置。
+To switch back to FAQ-only mode, set `BNBU_GENERATE_ANSWERS=false`. Other compatible providers can still use `OPENAI_API_KEY`, `OPENAI_BASE_URL`, and `BNBU_MODEL`.
 
-## 架构
+## Architecture
 
-可独立提交的英文系统架构图和 Level 1 数据流图已放在 [docs/diagrams](docs/diagrams/README.md)，包含 PNG、SVG 和可编辑 Mermaid 源码。
+Standalone English system architecture and Level 1 data flow diagrams are available in [docs/diagrams](docs/diagrams/README.md), including PNG, SVG, and editable Mermaid source files.
 
 ```text
-React 英文聊天页面
+React English chat interface
   → POST /api/chat
-  → FAQ 检索 + 政策小节检索（保留人群、学年、参评资格上下文）
-  → 无匹配：固定英文兜底
-  → 有匹配：合并证据 → GLM 根据原文生成英文回答
-  → 模型不可用：返回已有英文 FAQ 和相关英文政策片段（含学年、资格与限制）
-  → 回答 + 来源链接及政策小节
+  → FAQ retrieval + policy section retrieval (preserving applicant group, academic year, and eligibility context)
+  → No match: fixed English fallback response
+  → Match found: combine evidence → GLM generates an English answer from the source text
+  → Model unavailable: return existing English FAQs and relevant English policy excerpts (including academic year, eligibility, and restrictions)
+  → Answer + source links and policy sections
 
-官方资料 → 人工或离线爬虫整理 → knowledge_base/faq.json
-政策详情页 → raw 原始存档 → documents 英文正文 → 按小节/段落切分 → document_index.json
+Official sources → manual preparation or offline crawling → knowledge_base/faq.json
+Policy detail pages → raw source archive → English text in documents → section/paragraph chunks → document_index.json
 ```
 
-这是一套无会话状态的问答服务；聊天记录保留在当前页面内，不向模型发送历史对话。请提出完整问题。当前检索采用英文词项及同义概念匹配而非向量检索；仍需验证改写问题、跨类问题及兜底效果。API 的 retrieval 字段区分 FAQ 数量和文档块数量，answer_mode 区分 generated、faq、document 和 fallback。
+The question-answering service is stateless. Chat history stays within the current page and is not sent to the model, so questions should be self-contained. Retrieval currently matches English terms and synonymous concepts rather than using vector search; paraphrased questions, questions spanning categories, and fallback behavior still require validation. The API's `retrieval` field reports FAQ and document chunk counts separately, while `answer_mode` distinguishes `generated`, `faq`, `document`, and `fallback` responses.
 
-## 接口
+## API Endpoints
 
-- `GET /api/health`：服务及知识库状态。
-- `GET /api/knowledge-base`：五类及子类别的记录数量。
-- `POST /api/chat`：请求 `{"message":"How can I apply?"}`，响应包含 `response`、`sources`、`matched`、`answer_mode`。
-- 空问题、纯空格及超长问题返回 422；知识库格式错误返回 503。
-- 新页面不使用旧的控制台 WebSocket。
+- `GET /api/health`: service and knowledge base status.
+- `GET /api/knowledge-base`: record counts for the five categories and their subcategories.
+- `POST /api/chat`: accepts `{"message":"How can I apply?"}` and returns `response`, `sources`, `matched`, and `answer_mode`.
+- Empty, whitespace-only, and overly long questions return 422; invalid knowledge base formatting returns 503.
+- The current interface does not use the legacy console WebSocket.
 
-## 验证
+## Validation
 
 ```powershell
 .venv\Scripts\python.exe -m pip install -r requirements-dev.txt
@@ -94,7 +93,4 @@ cd frontend
 npm run build
 ```
 
-测试使用临时目录和合成数据，不向正式知识库写入内容，不访问外部模型。
-
-
-
+Tests use temporary directories and synthetic data. They do not write to the production knowledge base or access external models.

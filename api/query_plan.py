@@ -32,7 +32,7 @@ GENERIC = {
     'admissions': ('What are the entry requirements?', {'admission', 'admissions', 'entry', 'requirements', 'requirement', 'undergraduate'}),
     'tuition': ('How much does tuition cost?', {'tuition', 'fees', 'fee', 'cost', 'costs'}),
     'scholarships': ('What scholarships are available?', {'scholarship', 'scholarships', 'available', 'awards', 'award'}),
-    'accommodation': ('How do Phase I and Phase II accommodation differ?', {'accommodation', 'housing', 'options', 'dormitories', 'hostels'}),
+    'accommodation': ('accommodation', {'accommodation', 'housing', 'options', 'dorm', 'dorms', 'dormitory', 'dormitories', 'hostel', 'hostels'}),
 }
 
 
@@ -44,7 +44,7 @@ def _scope(question):
         ' in ' + next(iter(years)) if len(years) == 1 else '')
 
 
-def plan_question(question):
+def plan_question(question, *, academic_names=()):
     """Return multiple parts only when a supported compound shape is explicit.
 
     Detailed clauses are retained, rather than rewritten to broad topic names.
@@ -70,7 +70,21 @@ def plan_question(question):
 
     # Only lists with distinct topics are expanded. Two aspects of one award,
     # for example, keep the existing document retriever's compound handling.
-    clauses = [s.strip(' .?') for s in re.split(r',|;|\band\b', question, flags=re.I) if s.strip(' .?')]
+    # Conjunctions and commas inside official academic names belong to the
+    # name, e.g. Science and Technology or Tourism, Hospitality and Event
+    # Management. Split only outside those spans; retain the original text.
+    name_spans = [match.span() for name in academic_names if name
+                  for match in re.finditer(r'\b' + re.escape(name) + r'\b', question, re.I)]
+    clauses, start = [], 0
+    for separator in re.finditer(r'[,;?]|\.(?=\s|$)|\band\b', question, re.I):
+        if any(left <= separator.start() < right for left, right in name_spans):
+            continue
+        clause = question[start:separator.start()].strip()
+        if clause:
+            clauses.append(clause)
+        start = separator.end()
+    if question[start:].strip():
+        clauses.append(question[start:].strip())
     classified = []
     for clause in clauses:
         topic = next((t for t in TOPICS if re.search(t[3], clause, re.I)), None)
@@ -87,7 +101,7 @@ def plan_question(question):
             result.append(QuestionPart('other', clause, clause + scope))
             continue
         key, title, category, _ = topic
-        cleaned = re.sub(r'^(?:please\s+)?(?:list|explain|describe|show|tell me about)\s+(?:all\s+)?', '', clause, flags=re.I)
+        cleaned = re.sub(r'^(?:please\s+)?(?:list|explain|describe|show(?: me)?|tell me about|what about)\s+(?:all\s+)?', '', clause, flags=re.I)
         cleaned = re.sub(r'\bat BNBU\b', '', cleaned, flags=re.I).strip(' .?')
         # Remove only shared scope from the noun phrase before choosing a
         # broad query; keep detailed qualification/award/programme names intact.
@@ -100,7 +114,7 @@ def plan_question(question):
             if year_scope:
                 cleaned = re.sub(r'\bin ' + re.escape(year_scope[1]) + r'\b', '', cleaned, flags=re.I)
             cleaned = cleaned.strip()
-        words = set(re.findall(r'[a-z]+', cleaned.lower()))
+        words = set(re.findall(r'[a-z]+', cleaned.lower())) - {'the'}
         query = GENERIC[key][0] if key in GENERIC and words <= GENERIC[key][1] else cleaned
         result.append(QuestionPart(key, title, query + scope, category))
     return result

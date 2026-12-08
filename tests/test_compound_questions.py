@@ -82,6 +82,51 @@ class CompoundQuestionTests(unittest.TestCase):
         self.assertEqual(result['parts'][0]['status'], 'insufficient_evidence')
         self.assertNotIn('110,000', result['response'])
 
+    def test_faculty_name_is_not_split_and_dormitory_gets_room_information(self):
+        question = ('Show me the tuition fees and major programmes in Faculty of Science and Technology? '
+                    'And what about the dormitory?')
+        with patch.object(self.service, '_generate') as generate:
+            result = self.service.process_user_input(question)
+        generate.assert_not_called()
+        self.assertEqual([p['topic'] for p in result['parts']],
+                         ['tuition', 'programmes', 'accommodation'])
+        self.assertIn('Faculty of Science and Technology', result['parts'][1]['question'])
+        self.assertEqual(result['response'].count('- Data Science Programme'), 1)
+        self.assertNotIn('## Technology', result['response'])
+        self.assertIn('110,000', result['parts'][0]['answer'])
+        self.assertNotIn('132,000', result['response'])
+        self.assertIn('accommodation_phase_comparison', result['parts'][2]['sources'])
+        self.assertIn('Phase I', result['parts'][2]['answer'])
+        self.assertIn('Phase II', result['parts'][2]['answer'])
+        self.assertIn('mainland_accommodation_fees', result['parts'][2]['sources'])
+        for amount in ('6,400', '4,000', '3,500'):
+            self.assertIn(amount, result['parts'][2]['answer'])
+
+    def test_academic_names_preserve_internal_conjunctions_and_commas(self):
+        for name in ('Faculty of Humanities and Social Sciences',
+                     'Computer Science and Technology',
+                     'Tourism, Hospitality and Event Management'):
+            with self.subTest(name=name):
+                result = self.service.process_user_input('List tuition fees and programmes in ' + name + '.')
+                self.assertEqual([p['topic'] for p in result['parts']], ['tuition', 'programmes'])
+                self.assertIn(name, result['parts'][1]['question'])
+
+    def test_separate_sentence_and_unknown_request_stay_visible(self):
+        result = self.service.process_user_input(
+            'Show me tuition fees. What about the dormitory? And the capital of France?')
+        self.assertEqual([p['topic'] for p in result['parts']], ['tuition', 'accommodation', 'other'])
+        self.assertEqual(result['parts'][2]['status'], 'insufficient_evidence')
+
+    def test_faculty_tuition_excludes_unrelated_exception_but_keeps_explicit_request(self):
+        for faculty, music in [('Faculty of Science and Technology', False),
+                               ('School of Culture and Creativity', True)]:
+            with self.subTest(faculty=faculty):
+                result = self.service.process_user_input('List tuition fees and programmes in ' + faculty + '.')
+                self.assertEqual('132,000' in result['parts'][0]['answer'], music)
+        result = self.service.process_user_input(
+            'List Music Performance tuition fees and programmes in Faculty of Science and Technology.')
+        self.assertIn('132,000', result['parts'][0]['answer'])
+
     def test_l03_answers_rooms_and_facilities_without_inventing_phase_rates(self):
         result = self.service.process_user_input(L03)
         self.assertEqual(result['answer_status'], 'partial')
